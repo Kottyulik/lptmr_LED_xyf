@@ -1,0 +1,28 @@
+--cpu Cortex-M0+
+".\objects\clock_config.o"
+".\objects\peripherals_config.o"
+".\objects\pin_mux.o"
+".\objects\main.o"
+".\objects\led_data.o"
+".\objects\ws2812b.o"
+".\objects\dma_driver.o"
+".\objects\dma_hw_access.o"
+".\objects\dma_irq.o"
+".\objects\interrupt_manager.o"
+".\objects\pins_driver.o"
+".\objects\pins_port_hw_access.o"
+".\objects\uart_driver.o"
+".\objects\uart_hw_access.o"
+".\objects\uart_irq.o"
+".\objects\lptmr_driver.o"
+".\objects\lptmr_hw_access.o"
+".\objects\clock_ytm32b1lx.o"
+".\objects\osif_baremetal.o"
+".\objects\printf.o"
+".\objects\startup.o"
+".\objects\system_ytm32b1le0.o"
+".\objects\ytm32b1le0_startup_armc.o"
+--library_type=microlib --strict --scatter "link\YTM32B1LE0_flash.scf"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\Listings\lptmr.map" -o .\Objects\lptmr.axf

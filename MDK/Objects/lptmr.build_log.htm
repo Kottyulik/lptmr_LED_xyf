@@ -1,0 +1,85 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.38.0.0
+Copyright (C) 2022 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: yufang xiao, Linlux, LIC=7YKMH-W23P8-PNVAD-6CP7W-GT95F-MX3IF
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Professional  Version: 5.38.0.0
+Toolchain Path:  D:\KEIL5\ARM\ARMCLANG\Bin
+C Compiler:      ArmClang.exe V6.19
+Assembler:       Armasm.exe V6.19
+Linker/Locator:  ArmLink.exe V6.19
+Library Manager: ArmAr.exe V6.19
+Hex Converter:   FromElf.exe V6.19
+CPU DLL:         SARMCM3.DLL V5.38.0.0
+Dialog DLL:      DARMCM1.DLL V1.19.6.0
+Target DLL:      Segger\JL2CM3.dll V2.99.42.0
+Dialog DLL:      TARMCM1.DLL V1.14.6.0
+ 
+<h2>Project:</h2>
+C:\Users\xiaoyufang\eclipse-workspace\YTM32B1LE0_SDK_RTM_1.0.3\ytmicro_sdk\demos\YTM32B1LE0\lptmr\MDK\lptmr.uvprojx
+Project File Date:  09/24/2024
+
+<h2>Output:</h2>
+*** Using Compiler 'V6.19', folder: 'D:\KEIL5\ARM\ARMCLANG\Bin'
+Rebuild target 'lptmr'
+compiling clock_config.c...
+compiling peripherals_config.c...
+compiling main.c...
+compiling dma_irq.c...
+compiling pin_mux.c...
+compiling LED_Data.c...
+compiling interrupt_manager.c...
+../ECLIPSE/src/WS2812B.c(82): warning: & has lower precedence than ==; == will be evaluated first [-Wparentheses]
+                                        if( temp & 0x80  == 0 )
+                                                 ^~~~~~~~~~~~
+../ECLIPSE/src/WS2812B.c(82): note: place parentheses around the '==' expression to silence this warning
+                                        if( temp & 0x80  == 0 )
+                                                 ^
+                                                   (         )
+../ECLIPSE/src/WS2812B.c(82): note: place parentheses around the & expression to evaluate it first
+                                        if( temp & 0x80  == 0 )
+                                                 ^
+                                            (          )
+1 warning generated.
+compiling WS2812B.c...
+compiling pins_driver.c...
+compiling dma_hw_access.c...
+compiling dma_driver.c...
+compiling pins_port_hw_access.c...
+compiling uart_hw_access.c...
+compiling uart_irq.c...
+compiling lptmr_hw_access.c...
+compiling lptmr_driver.c...
+compiling printf.c...
+compiling startup.c...
+compiling system_YTM32B1LE0.c...
+compiling osif_baremetal.c...
+compiling uart_driver.c...
+compiling clock_YTM32B1Lx.c...
+assembling YTM32B1LE0_startup_armc.S...
+linking...
+Program Size: Code=3170 RO-data=15478 RW-data=60 ZI-data=1592  
+After Build - User command #1: D:\KEIL5\ARM\ARMCLANG\bin\fromelf.exe --bin --output=Objects\lptmr.bin .\Objects\lptmr.axf
+After Build - User command #2: D:\KEIL5\ARM\ARMCLANG\bin\fromelf.exe --m32 --output=Objects\lptmr.srec .\Objects\lptmr.axf
+".\Objects\lptmr.axf" - 0 Error(s), 1 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: YTMicro
+                https://doc.ytmicro.com/keil/YTMicro.YTM32B1LE0_DFP.1.2.0.pack
+                YTMicro.YTM32B1LE0_DFP.1.2.0
+                Device Family Pack for YTM32B1LE0
+
+<h2>Collection of Component include folders:</h2>
+  C:/Users/xiaoyufang/AppData/Local/Arm/Packs/YTMicro/YTM32B1LE0_DFP/1.2.0/Device/Include
+
+<h2>Collection of Component Files used:</h2>
+Build Time Elapsed:  00:00:02
+</pre>
+</body>
+</html>

@@ -1,0 +1,441 @@
+Dependencies for Project 'lptmr', Target 'lptmr': (DO NOT MODIFY !)
+CompilerVersion: 6190000::V6.19::ARMCLANG
+F (..\board\clock_config.c)(0x66F25442)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../../../platform/devices -I ../../../../platform/devices/common -I ../../../../CMSIS/Core/Include -I ../../../../platform/devices/YTM32B1LE0/startup -I ../../../../platform/devices/YTM32B1LE0/include -I ../../../../platform/drivers/inc -I ../../../../platform/drivers/src/pins -I ../../../../platform/drivers/src/dma -I ../../../../platform/drivers/src/uart -I ../../../../platform/drivers/src/lptmr -I ../../../../platform/drivers/src/clock/YTM32B1Lx -I ../../../../platform/drivers/src/interrupt -I ../../../../rtos/osif -I ../../../../utility/printf -I ../board -I ../src-IC:/Users/xiaoyufang/AppData/Local/Arm/Packs/YTMicro/YTM32B1LE0_DFP/1.2.0/Device/Include-D__UVISION_VERSION="538" -DCPU_YTM32B1LE0 -DYTM32B1LE0-o ./objects/clock_config.o -MD)
+I (..\board\clock_config.h)(0x646DD4B6)
+I (..\..\..\..\platform\drivers\inc\clock.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\device_registers.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdint.h)(0x63884908)
+I (..\..\..\..\CMSIS\Core\Include\core_cm0plus.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_version.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_compiler.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_armclang.h)(0x646DD4B6)
+I (..\..\..\..\platform\devices\common\core_common.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0_features.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\devassert.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdbool.h)(0x63884908)
+I (..\..\..\..\platform\devices\status.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\..\src\clock\YTM32B1Lx\clock_YTM32B1Lx.h)(0x646DD4B7)
+F (..\board\peripherals_config.c)(0x66F2707A)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../../../platform/devices -I ../../../../platform/devices/common -I ../../../../CMSIS/Core/Include -I ../../../../platform/devices/YTM32B1LE0/startup -I ../../../../platform/devices/YTM32B1LE0/include -I ../../../../platform/drivers/inc -I ../../../../platform/drivers/src/pins -I ../../../../platform/drivers/src/dma -I ../../../../platform/drivers/src/uart -I ../../../../platform/drivers/src/lptmr -I ../../../../platform/drivers/src/clock/YTM32B1Lx -I ../../../../platform/drivers/src/interrupt -I ../../../../rtos/osif -I ../../../../utility/printf -I ../board -I ../src-IC:/Users/xiaoyufang/AppData/Local/Arm/Packs/YTMicro/YTM32B1LE0_DFP/1.2.0/Device/Include-D__UVISION_VERSION="538" -DCPU_YTM32B1LE0 -DYTM32B1LE0-o ./objects/peripherals_config.o -MD)
+I (..\board\peripherals_config.h)(0x646DD4B6)
+I (..\..\..\..\platform\drivers\inc\uart_driver.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stddef.h)(0x63884908)
+I (..\..\..\..\platform\devices\device_registers.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdint.h)(0x63884908)
+I (..\..\..\..\CMSIS\Core\Include\core_cm0plus.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_version.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_compiler.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_armclang.h)(0x646DD4B6)
+I (..\..\..\..\platform\devices\common\core_common.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0_features.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\devassert.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdbool.h)(0x63884908)
+I (..\..\..\..\platform\devices\status.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\interrupt_manager.h)(0x646DD4B7)
+I (..\..\..\..\rtos\osif\osif.h)(0x646DD4B8)
+I (..\..\..\..\platform\drivers\inc\dma_driver.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\callbacks.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\lptmr_driver.h)(0x646DD4B7)
+F (..\board\pin_mux.c)(0x66F274A6)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../../../platform/devices -I ../../../../platform/devices/common -I ../../../../CMSIS/Core/Include -I ../../../../platform/devices/YTM32B1LE0/startup -I ../../../../platform/devices/YTM32B1LE0/include -I ../../../../platform/drivers/inc -I ../../../../platform/drivers/src/pins -I ../../../../platform/drivers/src/dma -I ../../../../platform/drivers/src/uart -I ../../../../platform/drivers/src/lptmr -I ../../../../platform/drivers/src/clock/YTM32B1Lx -I ../../../../platform/drivers/src/interrupt -I ../../../../rtos/osif -I ../../../../utility/printf -I ../board -I ../src-IC:/Users/xiaoyufang/AppData/Local/Arm/Packs/YTMicro/YTM32B1LE0_DFP/1.2.0/Device/Include-D__UVISION_VERSION="538" -DCPU_YTM32B1LE0 -DYTM32B1LE0-o ./objects/pin_mux.o -MD)
+I (..\board\pin_mux.h)(0x66F25442)
+I (..\..\..\..\platform\drivers\inc\pins_driver.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stddef.h)(0x63884908)
+I (..\..\..\..\platform\devices\device_registers.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdint.h)(0x63884908)
+I (..\..\..\..\CMSIS\Core\Include\core_cm0plus.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_version.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_compiler.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_armclang.h)(0x646DD4B6)
+I (..\..\..\..\platform\devices\common\core_common.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0_features.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\devassert.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdbool.h)(0x63884908)
+I (..\..\..\..\platform\devices\status.h)(0x646DD4B7)
+I (..\src\WS2812B.h)(0x66F27AF1)
+I (..\board\sdk_project_config.h)(0x646DD4B6)
+I (..\board\peripherals_config.h)(0x646DD4B6)
+I (..\..\..\..\platform\drivers\inc\uart_driver.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\interrupt_manager.h)(0x646DD4B7)
+I (..\..\..\..\rtos\osif\osif.h)(0x646DD4B8)
+I (..\..\..\..\platform\drivers\inc\dma_driver.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\callbacks.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\lptmr_driver.h)(0x646DD4B7)
+I (..\board\clock_config.h)(0x646DD4B6)
+I (..\..\..\..\platform\drivers\inc\clock.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\..\src\clock\YTM32B1Lx\clock_YTM32B1Lx.h)(0x646DD4B7)
+I (..\..\..\..\utility\printf\printf.h)(0x646DD4B8)
+F (..\src\main.c)(0x66F27BFA)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../../../platform/devices -I ../../../../platform/devices/common -I ../../../../CMSIS/Core/Include -I ../../../../platform/devices/YTM32B1LE0/startup -I ../../../../platform/devices/YTM32B1LE0/include -I ../../../../platform/drivers/inc -I ../../../../platform/drivers/src/pins -I ../../../../platform/drivers/src/dma -I ../../../../platform/drivers/src/uart -I ../../../../platform/drivers/src/lptmr -I ../../../../platform/drivers/src/clock/YTM32B1Lx -I ../../../../platform/drivers/src/interrupt -I ../../../../rtos/osif -I ../../../../utility/printf -I ../board -I ../src-IC:/Users/xiaoyufang/AppData/Local/Arm/Packs/YTMicro/YTM32B1LE0_DFP/1.2.0/Device/Include-D__UVISION_VERSION="538" -DCPU_YTM32B1LE0 -DYTM32B1LE0-o ./objects/main.o -MD)
+I (..\src\LED_Data.h)(0x66F27928)
+I (..\board\sdk_project_config.h)(0x646DD4B6)
+I (..\..\..\..\platform\devices\device_registers.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdint.h)(0x63884908)
+I (..\..\..\..\CMSIS\Core\Include\core_cm0plus.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_version.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_compiler.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_armclang.h)(0x646DD4B6)
+I (..\..\..\..\platform\devices\common\core_common.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0_features.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\devassert.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdbool.h)(0x63884908)
+I (..\board\peripherals_config.h)(0x646DD4B6)
+I (..\..\..\..\platform\drivers\inc\uart_driver.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stddef.h)(0x63884908)
+I (..\..\..\..\platform\devices\status.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\interrupt_manager.h)(0x646DD4B7)
+I (..\..\..\..\rtos\osif\osif.h)(0x646DD4B8)
+I (..\..\..\..\platform\drivers\inc\dma_driver.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\callbacks.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\lptmr_driver.h)(0x646DD4B7)
+I (..\board\pin_mux.h)(0x66F25442)
+I (..\..\..\..\platform\drivers\inc\pins_driver.h)(0x646DD4B7)
+I (..\board\clock_config.h)(0x646DD4B6)
+I (..\..\..\..\platform\drivers\inc\clock.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\..\src\clock\YTM32B1Lx\clock_YTM32B1Lx.h)(0x646DD4B7)
+I (..\..\..\..\utility\printf\printf.h)(0x646DD4B8)
+I (..\src\WS2812B.h)(0x66F27AF1)
+F (..\ECLIPSE\src\LED_Data.c)(0x66F27764)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../../../platform/devices -I ../../../../platform/devices/common -I ../../../../CMSIS/Core/Include -I ../../../../platform/devices/YTM32B1LE0/startup -I ../../../../platform/devices/YTM32B1LE0/include -I ../../../../platform/drivers/inc -I ../../../../platform/drivers/src/pins -I ../../../../platform/drivers/src/dma -I ../../../../platform/drivers/src/uart -I ../../../../platform/drivers/src/lptmr -I ../../../../platform/drivers/src/clock/YTM32B1Lx -I ../../../../platform/drivers/src/interrupt -I ../../../../rtos/osif -I ../../../../utility/printf -I ../board -I ../src-IC:/Users/xiaoyufang/AppData/Local/Arm/Packs/YTMicro/YTM32B1LE0_DFP/1.2.0/Device/Include-D__UVISION_VERSION="538" -DCPU_YTM32B1LE0 -DYTM32B1LE0-o ./objects/led_data.o -MD)
+I (..\ECLIPSE\src\LED_Data.h)(0x66F27928)
+I (..\board\sdk_project_config.h)(0x646DD4B6)
+I (..\..\..\..\platform\devices\device_registers.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdint.h)(0x63884908)
+I (..\..\..\..\CMSIS\Core\Include\core_cm0plus.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_version.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_compiler.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_armclang.h)(0x646DD4B6)
+I (..\..\..\..\platform\devices\common\core_common.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0_features.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\devassert.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdbool.h)(0x63884908)
+I (..\board\peripherals_config.h)(0x646DD4B6)
+I (..\..\..\..\platform\drivers\inc\uart_driver.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stddef.h)(0x63884908)
+I (..\..\..\..\platform\devices\status.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\interrupt_manager.h)(0x646DD4B7)
+I (..\..\..\..\rtos\osif\osif.h)(0x646DD4B8)
+I (..\..\..\..\platform\drivers\inc\dma_driver.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\callbacks.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\lptmr_driver.h)(0x646DD4B7)
+I (..\board\pin_mux.h)(0x66F25442)
+I (..\..\..\..\platform\drivers\inc\pins_driver.h)(0x646DD4B7)
+I (..\board\clock_config.h)(0x646DD4B6)
+I (..\..\..\..\platform\drivers\inc\clock.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\..\src\clock\YTM32B1Lx\clock_YTM32B1Lx.h)(0x646DD4B7)
+I (..\..\..\..\utility\printf\printf.h)(0x646DD4B8)
+F (..\ECLIPSE\src\WS2812B.c)(0x66F2894A)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../../../platform/devices -I ../../../../platform/devices/common -I ../../../../CMSIS/Core/Include -I ../../../../platform/devices/YTM32B1LE0/startup -I ../../../../platform/devices/YTM32B1LE0/include -I ../../../../platform/drivers/inc -I ../../../../platform/drivers/src/pins -I ../../../../platform/drivers/src/dma -I ../../../../platform/drivers/src/uart -I ../../../../platform/drivers/src/lptmr -I ../../../../platform/drivers/src/clock/YTM32B1Lx -I ../../../../platform/drivers/src/interrupt -I ../../../../rtos/osif -I ../../../../utility/printf -I ../board -I ../src-IC:/Users/xiaoyufang/AppData/Local/Arm/Packs/YTMicro/YTM32B1LE0_DFP/1.2.0/Device/Include-D__UVISION_VERSION="538" -DCPU_YTM32B1LE0 -DYTM32B1LE0-o ./objects/ws2812b.o -MD)
+I (..\src\WS2812B.h)(0x66F27AF1)
+I (..\board\sdk_project_config.h)(0x646DD4B6)
+I (..\..\..\..\platform\devices\device_registers.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdint.h)(0x63884908)
+I (..\..\..\..\CMSIS\Core\Include\core_cm0plus.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_version.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_compiler.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_armclang.h)(0x646DD4B6)
+I (..\..\..\..\platform\devices\common\core_common.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0_features.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\devassert.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdbool.h)(0x63884908)
+I (..\board\peripherals_config.h)(0x646DD4B6)
+I (..\..\..\..\platform\drivers\inc\uart_driver.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stddef.h)(0x63884908)
+I (..\..\..\..\platform\devices\status.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\interrupt_manager.h)(0x646DD4B7)
+I (..\..\..\..\rtos\osif\osif.h)(0x646DD4B8)
+I (..\..\..\..\platform\drivers\inc\dma_driver.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\callbacks.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\lptmr_driver.h)(0x646DD4B7)
+I (..\board\pin_mux.h)(0x66F25442)
+I (..\..\..\..\platform\drivers\inc\pins_driver.h)(0x646DD4B7)
+I (..\board\clock_config.h)(0x646DD4B6)
+I (..\..\..\..\platform\drivers\inc\clock.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\..\src\clock\YTM32B1Lx\clock_YTM32B1Lx.h)(0x646DD4B7)
+I (..\..\..\..\utility\printf\printf.h)(0x646DD4B8)
+I (..\ECLIPSE\src\LED_Data.h)(0x66F27928)
+F (..\..\..\..\platform\drivers\src\dma\dma_driver.c)(0x646DD4B7)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../../../platform/devices -I ../../../../platform/devices/common -I ../../../../CMSIS/Core/Include -I ../../../../platform/devices/YTM32B1LE0/startup -I ../../../../platform/devices/YTM32B1LE0/include -I ../../../../platform/drivers/inc -I ../../../../platform/drivers/src/pins -I ../../../../platform/drivers/src/dma -I ../../../../platform/drivers/src/uart -I ../../../../platform/drivers/src/lptmr -I ../../../../platform/drivers/src/clock/YTM32B1Lx -I ../../../../platform/drivers/src/interrupt -I ../../../../rtos/osif -I ../../../../utility/printf -I ../board -I ../src-IC:/Users/xiaoyufang/AppData/Local/Arm/Packs/YTMicro/YTM32B1LE0_DFP/1.2.0/Device/Include-D__UVISION_VERSION="538" -DCPU_YTM32B1LE0 -DYTM32B1LE0-o ./objects/dma_driver.o -MD)
+I (..\..\..\..\platform\drivers\src\dma\dma_irq.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\src\dma\dma_hw_access.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdint.h)(0x63884908)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdbool.h)(0x63884908)
+I (..\..\..\..\platform\drivers\inc\dma_driver.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\device_registers.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0.h)(0x646DD4B7)
+I (..\..\..\..\CMSIS\Core\Include\core_cm0plus.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_version.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_compiler.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_armclang.h)(0x646DD4B6)
+I (..\..\..\..\platform\devices\common\core_common.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0_features.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\devassert.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\status.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stddef.h)(0x63884908)
+I (..\..\..\..\platform\drivers\inc\clock_manager.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\clock.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\..\src\clock\YTM32B1Lx\clock_YTM32B1Lx.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\interrupt_manager.h)(0x646DD4B7)
+F (..\..\..\..\platform\drivers\src\dma\dma_hw_access.c)(0x646DD4B7)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../../../platform/devices -I ../../../../platform/devices/common -I ../../../../CMSIS/Core/Include -I ../../../../platform/devices/YTM32B1LE0/startup -I ../../../../platform/devices/YTM32B1LE0/include -I ../../../../platform/drivers/inc -I ../../../../platform/drivers/src/pins -I ../../../../platform/drivers/src/dma -I ../../../../platform/drivers/src/uart -I ../../../../platform/drivers/src/lptmr -I ../../../../platform/drivers/src/clock/YTM32B1Lx -I ../../../../platform/drivers/src/interrupt -I ../../../../rtos/osif -I ../../../../utility/printf -I ../board -I ../src-IC:/Users/xiaoyufang/AppData/Local/Arm/Packs/YTMicro/YTM32B1LE0_DFP/1.2.0/Device/Include-D__UVISION_VERSION="538" -DCPU_YTM32B1LE0 -DYTM32B1LE0-o ./objects/dma_hw_access.o -MD)
+I (..\..\..\..\platform\drivers\src\dma\dma_hw_access.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdint.h)(0x63884908)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdbool.h)(0x63884908)
+I (..\..\..\..\platform\drivers\inc\dma_driver.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\device_registers.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0.h)(0x646DD4B7)
+I (..\..\..\..\CMSIS\Core\Include\core_cm0plus.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_version.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_compiler.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_armclang.h)(0x646DD4B6)
+I (..\..\..\..\platform\devices\common\core_common.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0_features.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\devassert.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\status.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stddef.h)(0x63884908)
+F (..\..\..\..\platform\drivers\src\dma\dma_irq.c)(0x646DD4B7)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../../../platform/devices -I ../../../../platform/devices/common -I ../../../../CMSIS/Core/Include -I ../../../../platform/devices/YTM32B1LE0/startup -I ../../../../platform/devices/YTM32B1LE0/include -I ../../../../platform/drivers/inc -I ../../../../platform/drivers/src/pins -I ../../../../platform/drivers/src/dma -I ../../../../platform/drivers/src/uart -I ../../../../platform/drivers/src/lptmr -I ../../../../platform/drivers/src/clock/YTM32B1Lx -I ../../../../platform/drivers/src/interrupt -I ../../../../rtos/osif -I ../../../../utility/printf -I ../board -I ../src-IC:/Users/xiaoyufang/AppData/Local/Arm/Packs/YTMicro/YTM32B1LE0_DFP/1.2.0/Device/Include-D__UVISION_VERSION="538" -DCPU_YTM32B1LE0 -DYTM32B1LE0-o ./objects/dma_irq.o -MD)
+I (..\..\..\..\platform\drivers\src\dma\dma_irq.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\src\dma\dma_hw_access.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdint.h)(0x63884908)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdbool.h)(0x63884908)
+I (..\..\..\..\platform\drivers\inc\dma_driver.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\device_registers.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0.h)(0x646DD4B7)
+I (..\..\..\..\CMSIS\Core\Include\core_cm0plus.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_version.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_compiler.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_armclang.h)(0x646DD4B6)
+I (..\..\..\..\platform\devices\common\core_common.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0_features.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\devassert.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\status.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stddef.h)(0x63884908)
+F (..\..\..\..\platform\drivers\src\interrupt\interrupt_manager.c)(0x646DD4B7)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../../../platform/devices -I ../../../../platform/devices/common -I ../../../../CMSIS/Core/Include -I ../../../../platform/devices/YTM32B1LE0/startup -I ../../../../platform/devices/YTM32B1LE0/include -I ../../../../platform/drivers/inc -I ../../../../platform/drivers/src/pins -I ../../../../platform/drivers/src/dma -I ../../../../platform/drivers/src/uart -I ../../../../platform/drivers/src/lptmr -I ../../../../platform/drivers/src/clock/YTM32B1Lx -I ../../../../platform/drivers/src/interrupt -I ../../../../rtos/osif -I ../../../../utility/printf -I ../board -I ../src-IC:/Users/xiaoyufang/AppData/Local/Arm/Packs/YTMicro/YTM32B1LE0_DFP/1.2.0/Device/Include-D__UVISION_VERSION="538" -DCPU_YTM32B1LE0 -DYTM32B1LE0-o ./objects/interrupt_manager.o -MD)
+I (..\..\..\..\platform\drivers\inc\interrupt_manager.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\device_registers.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdint.h)(0x63884908)
+I (..\..\..\..\CMSIS\Core\Include\core_cm0plus.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_version.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_compiler.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_armclang.h)(0x646DD4B6)
+I (..\..\..\..\platform\devices\common\core_common.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0_features.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\devassert.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdbool.h)(0x63884908)
+F (..\..\..\..\platform\drivers\src\pins\pins_driver.c)(0x646DD4B7)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../../../platform/devices -I ../../../../platform/devices/common -I ../../../../CMSIS/Core/Include -I ../../../../platform/devices/YTM32B1LE0/startup -I ../../../../platform/devices/YTM32B1LE0/include -I ../../../../platform/drivers/inc -I ../../../../platform/drivers/src/pins -I ../../../../platform/drivers/src/dma -I ../../../../platform/drivers/src/uart -I ../../../../platform/drivers/src/lptmr -I ../../../../platform/drivers/src/clock/YTM32B1Lx -I ../../../../platform/drivers/src/interrupt -I ../../../../rtos/osif -I ../../../../utility/printf -I ../board -I ../src-IC:/Users/xiaoyufang/AppData/Local/Arm/Packs/YTMicro/YTM32B1LE0_DFP/1.2.0/Device/Include-D__UVISION_VERSION="538" -DCPU_YTM32B1LE0 -DYTM32B1LE0-o ./objects/pins_driver.o -MD)
+I (..\..\..\..\platform\devices\device_registers.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdint.h)(0x63884908)
+I (..\..\..\..\CMSIS\Core\Include\core_cm0plus.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_version.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_compiler.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_armclang.h)(0x646DD4B6)
+I (..\..\..\..\platform\devices\common\core_common.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0_features.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\devassert.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdbool.h)(0x63884908)
+I (..\..\..\..\platform\drivers\src\pins\pins_gpio_hw_access.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\pins_driver.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stddef.h)(0x63884908)
+I (..\..\..\..\platform\devices\status.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\src\pins\pins_port_hw_access.h)(0x646DD4B7)
+F (..\..\..\..\platform\drivers\src\pins\pins_port_hw_access.c)(0x646DD4B7)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../../../platform/devices -I ../../../../platform/devices/common -I ../../../../CMSIS/Core/Include -I ../../../../platform/devices/YTM32B1LE0/startup -I ../../../../platform/devices/YTM32B1LE0/include -I ../../../../platform/drivers/inc -I ../../../../platform/drivers/src/pins -I ../../../../platform/drivers/src/dma -I ../../../../platform/drivers/src/uart -I ../../../../platform/drivers/src/lptmr -I ../../../../platform/drivers/src/clock/YTM32B1Lx -I ../../../../platform/drivers/src/interrupt -I ../../../../rtos/osif -I ../../../../utility/printf -I ../board -I ../src-IC:/Users/xiaoyufang/AppData/Local/Arm/Packs/YTMicro/YTM32B1LE0_DFP/1.2.0/Device/Include-D__UVISION_VERSION="538" -DCPU_YTM32B1LE0 -DYTM32B1LE0-o ./objects/pins_port_hw_access.o -MD)
+I (..\..\..\..\platform\drivers\src\pins\pins_port_hw_access.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\pins_driver.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stddef.h)(0x63884908)
+I (..\..\..\..\platform\devices\device_registers.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdint.h)(0x63884908)
+I (..\..\..\..\CMSIS\Core\Include\core_cm0plus.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_version.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_compiler.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_armclang.h)(0x646DD4B6)
+I (..\..\..\..\platform\devices\common\core_common.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0_features.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\devassert.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdbool.h)(0x63884908)
+I (..\..\..\..\platform\devices\status.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\src\pins\pins_gpio_hw_access.h)(0x646DD4B7)
+F (..\..\..\..\platform\drivers\src\uart\uart_driver.c)(0x646DD4B7)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../../../platform/devices -I ../../../../platform/devices/common -I ../../../../CMSIS/Core/Include -I ../../../../platform/devices/YTM32B1LE0/startup -I ../../../../platform/devices/YTM32B1LE0/include -I ../../../../platform/drivers/inc -I ../../../../platform/drivers/src/pins -I ../../../../platform/drivers/src/dma -I ../../../../platform/drivers/src/uart -I ../../../../platform/drivers/src/lptmr -I ../../../../platform/drivers/src/clock/YTM32B1Lx -I ../../../../platform/drivers/src/interrupt -I ../../../../rtos/osif -I ../../../../utility/printf -I ../board -I ../src-IC:/Users/xiaoyufang/AppData/Local/Arm/Packs/YTMicro/YTM32B1LE0_DFP/1.2.0/Device/Include-D__UVISION_VERSION="538" -DCPU_YTM32B1LE0 -DYTM32B1LE0-o ./objects/uart_driver.o -MD)
+I (D:\KEIL5\ARM\ARMCLANG\include\stddef.h)(0x63884908)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdbool.h)(0x63884908)
+I (..\..\..\..\platform\drivers\src\uart\uart_hw_access.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\uart_driver.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\device_registers.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdint.h)(0x63884908)
+I (..\..\..\..\CMSIS\Core\Include\core_cm0plus.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_version.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_compiler.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_armclang.h)(0x646DD4B6)
+I (..\..\..\..\platform\devices\common\core_common.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0_features.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\devassert.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\status.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\interrupt_manager.h)(0x646DD4B7)
+I (..\..\..\..\rtos\osif\osif.h)(0x646DD4B8)
+I (..\..\..\..\platform\drivers\inc\dma_driver.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\callbacks.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\src\uart\uart_irq.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\clock_manager.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\clock.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\..\src\clock\YTM32B1Lx\clock_YTM32B1Lx.h)(0x646DD4B7)
+F (..\..\..\..\platform\drivers\src\uart\uart_hw_access.c)(0x646DD4B7)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../../../platform/devices -I ../../../../platform/devices/common -I ../../../../CMSIS/Core/Include -I ../../../../platform/devices/YTM32B1LE0/startup -I ../../../../platform/devices/YTM32B1LE0/include -I ../../../../platform/drivers/inc -I ../../../../platform/drivers/src/pins -I ../../../../platform/drivers/src/dma -I ../../../../platform/drivers/src/uart -I ../../../../platform/drivers/src/lptmr -I ../../../../platform/drivers/src/clock/YTM32B1Lx -I ../../../../platform/drivers/src/interrupt -I ../../../../rtos/osif -I ../../../../utility/printf -I ../board -I ../src-IC:/Users/xiaoyufang/AppData/Local/Arm/Packs/YTMicro/YTM32B1LE0_DFP/1.2.0/Device/Include-D__UVISION_VERSION="538" -DCPU_YTM32B1LE0 -DYTM32B1LE0-o ./objects/uart_hw_access.o -MD)
+I (..\..\..\..\platform\drivers\src\uart\uart_hw_access.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\uart_driver.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stddef.h)(0x63884908)
+I (..\..\..\..\platform\devices\device_registers.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdint.h)(0x63884908)
+I (..\..\..\..\CMSIS\Core\Include\core_cm0plus.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_version.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_compiler.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_armclang.h)(0x646DD4B6)
+I (..\..\..\..\platform\devices\common\core_common.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0_features.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\devassert.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdbool.h)(0x63884908)
+I (..\..\..\..\platform\devices\status.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\interrupt_manager.h)(0x646DD4B7)
+I (..\..\..\..\rtos\osif\osif.h)(0x646DD4B8)
+I (..\..\..\..\platform\drivers\inc\dma_driver.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\callbacks.h)(0x646DD4B7)
+F (..\..\..\..\platform\drivers\src\uart\uart_irq.c)(0x646DD4B7)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../../../platform/devices -I ../../../../platform/devices/common -I ../../../../CMSIS/Core/Include -I ../../../../platform/devices/YTM32B1LE0/startup -I ../../../../platform/devices/YTM32B1LE0/include -I ../../../../platform/drivers/inc -I ../../../../platform/drivers/src/pins -I ../../../../platform/drivers/src/dma -I ../../../../platform/drivers/src/uart -I ../../../../platform/drivers/src/lptmr -I ../../../../platform/drivers/src/clock/YTM32B1Lx -I ../../../../platform/drivers/src/interrupt -I ../../../../rtos/osif -I ../../../../utility/printf -I ../board -I ../src-IC:/Users/xiaoyufang/AppData/Local/Arm/Packs/YTMicro/YTM32B1LE0_DFP/1.2.0/Device/Include-D__UVISION_VERSION="538" -DCPU_YTM32B1LE0 -DYTM32B1LE0-o ./objects/uart_irq.o -MD)
+I (..\..\..\..\platform\drivers\src\uart\uart_irq.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\device_registers.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdint.h)(0x63884908)
+I (..\..\..\..\CMSIS\Core\Include\core_cm0plus.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_version.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_compiler.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_armclang.h)(0x646DD4B6)
+I (..\..\..\..\platform\devices\common\core_common.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0_features.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\devassert.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdbool.h)(0x63884908)
+I (..\..\..\..\platform\drivers\inc\interrupt_manager.h)(0x646DD4B7)
+F (..\..\..\..\platform\drivers\src\lptmr\lptmr_driver.c)(0x646DD4B7)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../../../platform/devices -I ../../../../platform/devices/common -I ../../../../CMSIS/Core/Include -I ../../../../platform/devices/YTM32B1LE0/startup -I ../../../../platform/devices/YTM32B1LE0/include -I ../../../../platform/drivers/inc -I ../../../../platform/drivers/src/pins -I ../../../../platform/drivers/src/dma -I ../../../../platform/drivers/src/uart -I ../../../../platform/drivers/src/lptmr -I ../../../../platform/drivers/src/clock/YTM32B1Lx -I ../../../../platform/drivers/src/interrupt -I ../../../../rtos/osif -I ../../../../utility/printf -I ../board -I ../src-IC:/Users/xiaoyufang/AppData/Local/Arm/Packs/YTMicro/YTM32B1LE0_DFP/1.2.0/Device/Include-D__UVISION_VERSION="538" -DCPU_YTM32B1LE0 -DYTM32B1LE0-o ./objects/lptmr_driver.o -MD)
+I (..\..\..\..\platform\drivers\inc\lptmr_driver.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdint.h)(0x63884908)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdbool.h)(0x63884908)
+I (..\..\..\..\platform\devices\status.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\device_registers.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0.h)(0x646DD4B7)
+I (..\..\..\..\CMSIS\Core\Include\core_cm0plus.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_version.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_compiler.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_armclang.h)(0x646DD4B6)
+I (..\..\..\..\platform\devices\common\core_common.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0_features.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\devassert.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\src\lptmr\lptmr_hw_access.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stddef.h)(0x63884908)
+I (..\..\..\..\platform\drivers\inc\clock_manager.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\clock.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\..\src\clock\YTM32B1Lx\clock_YTM32B1Lx.h)(0x646DD4B7)
+F (..\..\..\..\platform\drivers\src\lptmr\lptmr_hw_access.c)(0x646DD4B7)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../../../platform/devices -I ../../../../platform/devices/common -I ../../../../CMSIS/Core/Include -I ../../../../platform/devices/YTM32B1LE0/startup -I ../../../../platform/devices/YTM32B1LE0/include -I ../../../../platform/drivers/inc -I ../../../../platform/drivers/src/pins -I ../../../../platform/drivers/src/dma -I ../../../../platform/drivers/src/uart -I ../../../../platform/drivers/src/lptmr -I ../../../../platform/drivers/src/clock/YTM32B1Lx -I ../../../../platform/drivers/src/interrupt -I ../../../../rtos/osif -I ../../../../utility/printf -I ../board -I ../src-IC:/Users/xiaoyufang/AppData/Local/Arm/Packs/YTMicro/YTM32B1LE0_DFP/1.2.0/Device/Include-D__UVISION_VERSION="538" -DCPU_YTM32B1LE0 -DYTM32B1LE0-o ./objects/lptmr_hw_access.o -MD)
+I (..\..\..\..\platform\drivers\src\lptmr\lptmr_hw_access.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdint.h)(0x63884908)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdbool.h)(0x63884908)
+I (D:\KEIL5\ARM\ARMCLANG\include\stddef.h)(0x63884908)
+I (..\..\..\..\platform\devices\device_registers.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0.h)(0x646DD4B7)
+I (..\..\..\..\CMSIS\Core\Include\core_cm0plus.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_version.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_compiler.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_armclang.h)(0x646DD4B6)
+I (..\..\..\..\platform\devices\common\core_common.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0_features.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\devassert.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\lptmr_driver.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\status.h)(0x646DD4B7)
+F (..\..\..\..\platform\drivers\src\clock\YTM32B1Lx\clock_YTM32B1Lx.c)(0x646DD4B7)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../../../platform/devices -I ../../../../platform/devices/common -I ../../../../CMSIS/Core/Include -I ../../../../platform/devices/YTM32B1LE0/startup -I ../../../../platform/devices/YTM32B1LE0/include -I ../../../../platform/drivers/inc -I ../../../../platform/drivers/src/pins -I ../../../../platform/drivers/src/dma -I ../../../../platform/drivers/src/uart -I ../../../../platform/drivers/src/lptmr -I ../../../../platform/drivers/src/clock/YTM32B1Lx -I ../../../../platform/drivers/src/interrupt -I ../../../../rtos/osif -I ../../../../utility/printf -I ../board -I ../src-IC:/Users/xiaoyufang/AppData/Local/Arm/Packs/YTMicro/YTM32B1LE0_DFP/1.2.0/Device/Include-D__UVISION_VERSION="538" -DCPU_YTM32B1LE0 -DYTM32B1LE0-o ./objects/clock_ytm32b1lx.o -MD)
+I (..\..\..\..\platform\devices\device_registers.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdint.h)(0x63884908)
+I (..\..\..\..\CMSIS\Core\Include\core_cm0plus.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_version.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_compiler.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_armclang.h)(0x646DD4B6)
+I (..\..\..\..\platform\devices\common\core_common.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0_features.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\devassert.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdbool.h)(0x63884908)
+I (..\..\..\..\platform\drivers\src\clock\YTM32B1Lx\ipc_hw_access.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stddef.h)(0x63884908)
+I (..\..\..\..\platform\drivers\src\clock\YTM32B1Lx\scu_hw_access.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\clock.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\status.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\..\src\clock\YTM32B1Lx\clock_YTM32B1Lx.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\interrupt_manager.h)(0x646DD4B7)
+F (..\..\..\..\rtos\osif\osif_baremetal.c)(0x646DD4B8)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../../../platform/devices -I ../../../../platform/devices/common -I ../../../../CMSIS/Core/Include -I ../../../../platform/devices/YTM32B1LE0/startup -I ../../../../platform/devices/YTM32B1LE0/include -I ../../../../platform/drivers/inc -I ../../../../platform/drivers/src/pins -I ../../../../platform/drivers/src/dma -I ../../../../platform/drivers/src/uart -I ../../../../platform/drivers/src/lptmr -I ../../../../platform/drivers/src/clock/YTM32B1Lx -I ../../../../platform/drivers/src/interrupt -I ../../../../rtos/osif -I ../../../../utility/printf -I ../board -I ../src-IC:/Users/xiaoyufang/AppData/Local/Arm/Packs/YTMicro/YTM32B1LE0_DFP/1.2.0/Device/Include-D__UVISION_VERSION="538" -DCPU_YTM32B1LE0 -DYTM32B1LE0-o ./objects/osif_baremetal.o -MD)
+I (..\..\..\..\rtos\osif\osif.h)(0x646DD4B8)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdint.h)(0x63884908)
+I (..\..\..\..\platform\devices\status.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stddef.h)(0x63884908)
+I (..\..\..\..\platform\devices\device_registers.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0.h)(0x646DD4B7)
+I (..\..\..\..\CMSIS\Core\Include\core_cm0plus.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_version.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_compiler.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_armclang.h)(0x646DD4B6)
+I (..\..\..\..\platform\devices\common\core_common.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0_features.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\devassert.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdbool.h)(0x63884908)
+I (..\..\..\..\platform\drivers\inc\interrupt_manager.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\clock_manager.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\clock.h)(0x646DD4B7)
+I (..\..\..\..\platform\drivers\inc\..\src\clock\YTM32B1Lx\clock_YTM32B1Lx.h)(0x646DD4B7)
+F (..\..\..\..\utility\printf\printf.c)(0x646DD4B8)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../../../platform/devices -I ../../../../platform/devices/common -I ../../../../CMSIS/Core/Include -I ../../../../platform/devices/YTM32B1LE0/startup -I ../../../../platform/devices/YTM32B1LE0/include -I ../../../../platform/drivers/inc -I ../../../../platform/drivers/src/pins -I ../../../../platform/drivers/src/dma -I ../../../../platform/drivers/src/uart -I ../../../../platform/drivers/src/lptmr -I ../../../../platform/drivers/src/clock/YTM32B1Lx -I ../../../../platform/drivers/src/interrupt -I ../../../../rtos/osif -I ../../../../utility/printf -I ../board -I ../src-IC:/Users/xiaoyufang/AppData/Local/Arm/Packs/YTMicro/YTM32B1LE0_DFP/1.2.0/Device/Include-D__UVISION_VERSION="538" -DCPU_YTM32B1LE0 -DYTM32B1LE0-o ./objects/printf.o -MD)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdarg.h)(0x63884908)
+I (D:\KEIL5\ARM\ARMCLANG\include\stddef.h)(0x63884908)
+I (..\..\..\..\utility\printf\printf.h)(0x646DD4B8)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdint.h)(0x63884908)
+F (..\..\..\..\platform\devices\startup.c)(0x646DD4B7)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../../../platform/devices -I ../../../../platform/devices/common -I ../../../../CMSIS/Core/Include -I ../../../../platform/devices/YTM32B1LE0/startup -I ../../../../platform/devices/YTM32B1LE0/include -I ../../../../platform/drivers/inc -I ../../../../platform/drivers/src/pins -I ../../../../platform/drivers/src/dma -I ../../../../platform/drivers/src/uart -I ../../../../platform/drivers/src/lptmr -I ../../../../platform/drivers/src/clock/YTM32B1Lx -I ../../../../platform/drivers/src/interrupt -I ../../../../rtos/osif -I ../../../../utility/printf -I ../board -I ../src-IC:/Users/xiaoyufang/AppData/Local/Arm/Packs/YTMicro/YTM32B1LE0_DFP/1.2.0/Device/Include-D__UVISION_VERSION="538" -DCPU_YTM32B1LE0 -DYTM32B1LE0-o ./objects/startup.o -MD)
+I (..\..\..\..\platform\devices\startup.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdint.h)(0x63884908)
+I (..\..\..\..\platform\devices\device_registers.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0.h)(0x646DD4B7)
+I (..\..\..\..\CMSIS\Core\Include\core_cm0plus.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_version.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_compiler.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_armclang.h)(0x646DD4B6)
+I (..\..\..\..\platform\devices\common\core_common.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0_features.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\devassert.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdbool.h)(0x63884908)
+F (..\..\..\..\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.c)(0x646DD4B7)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../../../platform/devices -I ../../../../platform/devices/common -I ../../../../CMSIS/Core/Include -I ../../../../platform/devices/YTM32B1LE0/startup -I ../../../../platform/devices/YTM32B1LE0/include -I ../../../../platform/drivers/inc -I ../../../../platform/drivers/src/pins -I ../../../../platform/drivers/src/dma -I ../../../../platform/drivers/src/uart -I ../../../../platform/drivers/src/lptmr -I ../../../../platform/drivers/src/clock/YTM32B1Lx -I ../../../../platform/drivers/src/interrupt -I ../../../../rtos/osif -I ../../../../utility/printf -I ../board -I ../src-IC:/Users/xiaoyufang/AppData/Local/Arm/Packs/YTMicro/YTM32B1LE0_DFP/1.2.0/Device/Include-D__UVISION_VERSION="538" -DCPU_YTM32B1LE0 -DYTM32B1LE0-o ./objects/system_ytm32b1le0.o -MD)
+I (..\..\..\..\platform\devices\device_registers.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdint.h)(0x63884908)
+I (..\..\..\..\CMSIS\Core\Include\core_cm0plus.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_version.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_compiler.h)(0x646DD4B6)
+I (..\..\..\..\CMSIS\Core\Include\cmsis_armclang.h)(0x646DD4B6)
+I (..\..\..\..\platform\devices\common\core_common.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\YTM32B1LE0\include\YTM32B1LE0_features.h)(0x646DD4B7)
+I (..\..\..\..\platform\devices\devassert.h)(0x646DD4B7)
+I (D:\KEIL5\ARM\ARMCLANG\include\stdbool.h)(0x63884908)
+F (..\..\..\..\platform\devices\YTM32B1LE0\startup\armc\YTM32B1LE0_startup_armc.S)(0x646DD4B7)(--target=arm-arm-none-eabi -mcpu=cortex-m0plus -masm=auto  -Wa,armasm,--diag_suppress=A1950W -c-gdwarf-4 -D__MICROLIB -I ../../../../platform/devices -I ../../../../platform/devices/common -I ../../../../CMSIS/Core/Include -I ../../../../platform/devices/YTM32B1LE0/startup -I ../../../../platform/devices/YTM32B1LE0/include -I ../../../../platform/drivers/inc -I ../../../../platform/drivers/src/pins -I ../../../../platform/drivers/src/dma -I ../../../../platform/drivers/src/uart -I ../../../../platform/drivers/src/lptmr -I ../../../../platform/drivers/src/clock/YTM32B1Lx -I ../../../../platform/drivers/src/interrupt -I ../../../../rtos/osif -I ../../../../utility/printf -I ../board -I ../src-IC:/Users/xiaoyufang/AppData/Local/Arm/Packs/YTMicro/YTM32B1LE0_DFP/1.2.0/Device/Include-D__UVISION_VERSION=538-o ./objects/ytm32b1le0_startup_armc.o)

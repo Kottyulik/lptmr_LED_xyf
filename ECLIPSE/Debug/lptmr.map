@@ -1,0 +1,1661 @@
+Archive member included to satisfy reference by file (symbol)
+
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+                              drivers\clock_YTM32B1Lx.o (__aeabi_uidiv)
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
+                              d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o) (__aeabi_idiv0)
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_aeabi_uldivmod.o)
+                              drivers\lptmr_driver.o (__aeabi_uldivmod)
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_muldi3.o)
+                              drivers\lptmr_driver.o (__aeabi_lmul)
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
+                              d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_aeabi_uldivmod.o) (__udivmoddi4)
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzdi2.o)
+                              d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o) (__clzdi2)
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzsi2.o)
+                              d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzdi2.o) (__clzsi2)
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-exit.o)
+                              d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o (exit)
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-impure.o)
+                              d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-exit.o) (_global_impure_ptr)
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-init.o)
+                              d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o (__libc_init_array)
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-memset.o)
+                              d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o (memset)
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__call_atexit.o)
+                              d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-exit.o) (__call_exitprocs)
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-atexit.o)
+                              d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__call_atexit.o) (atexit)
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-fini.o)
+                              d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__call_atexit.o) (__libc_fini_array)
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+                              d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__call_atexit.o) (__retarget_lock_acquire_recursive)
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__atexit.o)
+                              d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-atexit.o) (__register_exitproc)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crti.o
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crti.o
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crti.o
+ .data          0x00000000        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+ .rodata        0x00000000       0x24 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+ .text          0x00000000       0x80 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+ .ARM.extab     0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+ .ARM.exidx     0x00000000       0x10 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+ .ARM.attributes
+                0x00000000       0x1b d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+ .text          0x00000000        0x0 app\main.o
+ .data          0x00000000        0x0 app\main.o
+ .bss           0x00000000        0x0 app\main.o
+ .data.test     0x00000000        0x1 app\main.o
+ .text.printf_char
+                0x00000000       0x20 app\main.o
+ .text          0x00000000        0x0 board\clock_config.o
+ .data          0x00000000        0x0 board\clock_config.o
+ .bss           0x00000000        0x0 board\clock_config.o
+ .text          0x00000000        0x0 board\peripherals_config.o
+ .data          0x00000000        0x0 board\peripherals_config.o
+ .bss           0x00000000        0x0 board\peripherals_config.o
+ .bss.UartState
+                0x00000000       0x34 board\peripherals_config.o
+ .rodata.UartInitConfig
+                0x00000000        0xc board\peripherals_config.o
+ .text          0x00000000        0x0 board\pin_mux.o
+ .data          0x00000000        0x0 board\pin_mux.o
+ .bss           0x00000000        0x0 board\pin_mux.o
+ .text          0x00000000        0x0 drivers\clock_YTM32B1Lx.o
+ .data          0x00000000        0x0 drivers\clock_YTM32B1Lx.o
+ .bss           0x00000000        0x0 drivers\clock_YTM32B1Lx.o
+ .text.CLOCK_SYS_GetCurrentConfiguration
+                0x00000000       0x14 drivers\clock_YTM32B1Lx.o
+ .text.CLOCK_SYS_GetErrorCallback
+                0x00000000       0x38 drivers\clock_YTM32B1Lx.o
+ .text          0x00000000        0x0 drivers\dma_driver.o
+ .data          0x00000000        0x0 drivers\dma_driver.o
+ .bss           0x00000000        0x0 drivers\dma_driver.o
+ .text.DMA_SetHaltOnErrorCmd
+                0x00000000       0x44 drivers\dma_driver.o
+ .text.DMA_SetTransferLoopMappingCmd
+                0x00000000       0x44 drivers\dma_driver.o
+ .text.DMA_TriggerChannelStart
+                0x00000000       0x44 drivers\dma_driver.o
+ .text.DMA_CTSSetEngineStall
+                0x00000000       0x78 drivers\dma_driver.o
+ .text.DMA_CTSSetSrcAddr
+                0x00000000       0x28 drivers\dma_driver.o
+ .text.DMA_CTSSetSrcOffset
+                0x00000000       0x36 drivers\dma_driver.o
+ .text.DMA_CTSSetSrcTransferSize
+                0x00000000       0x7c drivers\dma_driver.o
+ .text.DMA_CTSSetDestTransferSize
+                0x00000000       0x70 drivers\dma_driver.o
+ .text.DMA_CTSSetSrcMinorLoopOffsetCmd
+                0x00000000       0x72 drivers\dma_driver.o
+ .text.DMA_CTSSetDestMinorLoopOffsetCmd
+                0x00000000       0x78 drivers\dma_driver.o
+ .text.DMA_CTSSetSrcLastAdjust
+                0x00000000       0x30 drivers\dma_driver.o
+ .text.DMA_CTSSetDestAddr
+                0x00000000       0x2e drivers\dma_driver.o
+ .text.DMA_CTSSetDestOffset
+                0x00000000       0x3c drivers\dma_driver.o
+ .text.DMA_CTSSetDestLastAdjust
+                0x00000000       0x2e drivers\dma_driver.o
+ .text.DMA_CTSSetRamReloadCmd
+                0x00000000       0x78 drivers\dma_driver.o
+ .text.DMA_CTSSetChannelTriggerLink
+                0x00000000       0xdc drivers\dma_driver.o
+ .text.DMA_CTSSetDisableDmaRequestAfterCTSDoneCmd
+                0x00000000       0x78 drivers\dma_driver.o
+ .text.DMA_CTSSetMajorHalfCompleteIntCmd
+                0x00000000       0x80 drivers\dma_driver.o
+ .text.DMA_CTSSetMajorCompleteIntCmd
+                0x00000000       0x7c drivers\dma_driver.o
+ .text.DMAMUX_SetChannelSource
+                0x00000000       0x32 drivers\dma_driver.o
+ .rodata.s_dmaBase
+                0x00000000        0x4 drivers\dma_driver.o
+ .rodata.s_dmaIrqId
+                0x00000000        0x4 drivers\dma_driver.o
+ .rodata.s_dmaErrIrqId
+                0x00000000        0x1 drivers\dma_driver.o
+ .text.DMA_DRV_Init
+                0x00000000      0x124 drivers\dma_driver.o
+ .text.DMA_DRV_Deinit
+                0x00000000       0xa8 drivers\dma_driver.o
+ .text.DMA_DRV_ChannelInit
+                0x00000000       0xdc drivers\dma_driver.o
+ .text.DMA_DRV_InstallCallback
+                0x00000000       0x40 drivers\dma_driver.o
+ .text.DMA_DRV_ReleaseChannel
+                0x00000000       0x70 drivers\dma_driver.o
+ .text.DMA_DRV_ClearSoftwareCTS
+                0x00000000       0x1a drivers\dma_driver.o
+ .text.DMA_DRV_ConfigSingleBlockTransfer
+                0x00000000      0x1f0 drivers\dma_driver.o
+ .text.DMA_DRV_ConfigMultiBlockTransfer
+                0x00000000       0xac drivers\dma_driver.o
+ .text.DMA_DRV_ConfigLoopTransfer
+                0x00000000       0x58 drivers\dma_driver.o
+ .text.DMA_DRV_ConfigRamReloadTransfer
+                0x00000000      0x2e8 drivers\dma_driver.o
+ .text.DMA_DRV_StartChannel
+                0x00000000       0x48 drivers\dma_driver.o
+ .text.DMA_DRV_StopChannel
+                0x00000000       0x48 drivers\dma_driver.o
+ .text.DMA_DRV_SetChannelRequestAndTrigger
+                0x00000000       0x54 drivers\dma_driver.o
+ .text.DMA_DRV_ClearCTS
+                0x00000000       0x44 drivers\dma_driver.o
+ .text.DMA_DRV_SetSrcAddr
+                0x00000000       0x48 drivers\dma_driver.o
+ .text.DMA_DRV_SetSrcOffset
+                0x00000000       0x50 drivers\dma_driver.o
+ .text.DMA_DRV_SetSrcReadChunkSize
+                0x00000000       0x4c drivers\dma_driver.o
+ .text.DMA_DRV_SetSrcLastAddrAdjustment
+                0x00000000       0x48 drivers\dma_driver.o
+ .text.DMA_DRV_SetDestLastAddrAdjustment
+                0x00000000       0x48 drivers\dma_driver.o
+ .text.DMA_DRV_SetDestAddr
+                0x00000000       0x48 drivers\dma_driver.o
+ .text.DMA_DRV_SetDestOffset
+                0x00000000       0x50 drivers\dma_driver.o
+ .text.DMA_DRV_SetDestWriteChunkSize
+                0x00000000       0x4c drivers\dma_driver.o
+ .text.DMA_DRV_SetTransferLoopBlockSize
+                0x00000000       0x48 drivers\dma_driver.o
+ .text.DMA_DRV_SetTriggerLoopIterationCount
+                0x00000000       0x48 drivers\dma_driver.o
+ .text.DMA_DRV_GetRemainingTriggerIterationsCount
+                0x00000000       0x4c drivers\dma_driver.o
+ .text.DMA_DRV_SetRamReloadLink
+                0x00000000       0x48 drivers\dma_driver.o
+ .text.DMA_DRV_DisableRequestsOnTransferComplete
+                0x00000000       0x4c drivers\dma_driver.o
+ .text.DMA_DRV_ConfigureInterrupt
+                0x00000000       0x9c drivers\dma_driver.o
+ .text.DMA_DRV_CancelTransfer
+                0x00000000       0x4c drivers\dma_driver.o
+ .text.DMA_DRV_TriggerSwRequest
+                0x00000000       0x44 drivers\dma_driver.o
+ .text.DMA_DRV_PushConfigToSCTS
+                0x00000000      0x102 drivers\dma_driver.o
+ .text.DMA_DRV_PushConfigToReg
+                0x00000000      0x1dc drivers\dma_driver.o
+ .text.DMA_DRV_GetChannelStatus
+                0x00000000       0x28 drivers\dma_driver.o
+ .text.DMA_DRV_ClearStructure
+                0x00000000       0x2e drivers\dma_driver.o
+ .text          0x00000000        0x0 drivers\dma_hw_access.o
+ .data          0x00000000        0x0 drivers\dma_hw_access.o
+ .bss           0x00000000        0x0 drivers\dma_hw_access.o
+ .text.DMA_Init
+                0x00000000       0x88 drivers\dma_hw_access.o
+ .text.DMA_CancelTransfer
+                0x00000000       0x44 drivers\dma_hw_access.o
+ .text.DMA_CancelTransferWithError
+                0x00000000       0x44 drivers\dma_hw_access.o
+ .text.DMA_SetErrorIntCmd
+                0x00000000       0x54 drivers\dma_hw_access.o
+ .text.DMA_CTSClearReg
+                0x00000000       0xf4 drivers\dma_hw_access.o
+ .text.DMA_CTSSetAttribute
+                0x00000000       0x8e drivers\dma_hw_access.o
+ .text.DMA_CTSSetNbytes
+                0x00000000       0xe2 drivers\dma_hw_access.o
+ .text.DMA_CTSSetTransferLoopOffset
+                0x00000000       0xc0 drivers\dma_hw_access.o
+ .text.DMA_CTSSetRamReloadLink
+                0x00000000       0x2e drivers\dma_hw_access.o
+ .text.DMA_CTSSetChannelLoopLink
+                0x00000000      0x1a0 drivers\dma_hw_access.o
+ .text.DMA_CTSSetTriggerCount
+                0x00000000      0x190 drivers\dma_hw_access.o
+ .text.DMA_CTSGetCurrentTriggerCount
+                0x00000000       0x80 drivers\dma_hw_access.o
+ .text.DMAMUX_Init
+                0x00000000       0x42 drivers\dma_hw_access.o
+ .text          0x00000000        0x0 drivers\dma_irq.o
+ .data          0x00000000        0x0 drivers\dma_irq.o
+ .bss           0x00000000        0x0 drivers\dma_irq.o
+ .text          0x00000000        0x0 drivers\interrupt_manager.o
+ .data          0x00000000        0x0 drivers\interrupt_manager.o
+ .bss           0x00000000        0x0 drivers\interrupt_manager.o
+ .text.__NVIC_DisableIRQ
+                0x00000000       0x44 drivers\interrupt_manager.o
+ .text.__NVIC_GetPendingIRQ
+                0x00000000       0x40 drivers\interrupt_manager.o
+ .text.__NVIC_SetPendingIRQ
+                0x00000000       0x38 drivers\interrupt_manager.o
+ .text.__NVIC_ClearPendingIRQ
+                0x00000000       0x38 drivers\interrupt_manager.o
+ .text.__NVIC_SetPriority
+                0x00000000       0xdc drivers\interrupt_manager.o
+ .text.__NVIC_GetPriority
+                0x00000000       0x7c drivers\interrupt_manager.o
+ .text.INT_SYS_InstallHandler
+                0x00000000       0x80 drivers\interrupt_manager.o
+ .text.INT_SYS_DisableIRQ
+                0x00000000       0x20 drivers\interrupt_manager.o
+ .text.INT_SYS_SetPriority
+                0x00000000       0x2c drivers\interrupt_manager.o
+ .text.INT_SYS_GetPriority
+                0x00000000       0x24 drivers\interrupt_manager.o
+ .text.INT_SYS_ClearPending
+                0x00000000       0x20 drivers\interrupt_manager.o
+ .text.INT_SYS_SetPending
+                0x00000000       0x20 drivers\interrupt_manager.o
+ .text.INT_SYS_GetPending
+                0x00000000       0x22 drivers\interrupt_manager.o
+ .text          0x00000000        0x0 drivers\lptmr_driver.o
+ .data          0x00000000        0x0 drivers\lptmr_driver.o
+ .bss           0x00000000        0x0 drivers\lptmr_driver.o
+ .text.lpTMR_GetDmaRequest
+                0x00000000       0x2a drivers\lptmr_driver.o
+ .text.lpTMR_GetCompareFlag
+                0x00000000       0x28 drivers\lptmr_driver.o
+ .text.lpTMR_GetInterruptEnable
+                0x00000000       0x28 drivers\lptmr_driver.o
+ .text.lpTMR_GetPinSelect
+                0x00000000       0x24 drivers\lptmr_driver.o
+ .text.lpTMR_GetPinPolarity
+                0x00000000       0x2a drivers\lptmr_driver.o
+ .text.lpTMR_GetFreeRunning
+                0x00000000       0x2a drivers\lptmr_driver.o
+ .text.lpTMR_GetWorkMode
+                0x00000000       0x2a drivers\lptmr_driver.o
+ .text.lpTMR_GetEnable
+                0x00000000       0x28 drivers\lptmr_driver.o
+ .text.lpTMR_Disable
+                0x00000000       0x24 drivers\lptmr_driver.o
+ .text.lpTMR_GetPrescaler
+                0x00000000       0x24 drivers\lptmr_driver.o
+ .text.lpTMR_GetBypass
+                0x00000000       0x2a drivers\lptmr_driver.o
+ .text.lpTMR_GetCompareValue
+                0x00000000       0x22 drivers\lptmr_driver.o
+ .text.lpTMR_GetCounterValue
+                0x00000000       0x24 drivers\lptmr_driver.o
+ .rodata.g_lptmrBase
+                0x00000000        0x4 drivers\lptmr_driver.o
+ .rodata.s_lptmrClkNames
+                0x00000000        0x1 drivers\lptmr_driver.o
+ .text.lptmr_cfg2p
+                0x00000000       0x40 drivers\lptmr_driver.o
+ .text.lptmr_Ticks2Us
+                0x00000000      0x148 drivers\lptmr_driver.o
+ .text.lpTMR_DRV_InitConfigStruct
+                0x00000000       0x4c drivers\lptmr_driver.o
+ .text.lpTMR_DRV_Deinit
+                0x00000000       0x28 drivers\lptmr_driver.o
+ .text.lpTMR_DRV_GetConfig
+                0x00000000       0xb0 drivers\lptmr_driver.o
+ .text.lpTMR_DRV_SetCompareValueByCount
+                0x00000000       0xa0 drivers\lptmr_driver.o
+ .text.lpTMR_DRV_GetCompareValueByCount
+                0x00000000       0x2c drivers\lptmr_driver.o
+ .text.lpTMR_DRV_SetCompareValueByUs
+                0x00000000       0xe4 drivers\lptmr_driver.o
+ .text.lpTMR_DRV_GetCompareValueByUs
+                0x00000000       0x74 drivers\lptmr_driver.o
+ .text.lpTMR_DRV_GetCompareFlag
+                0x00000000       0x2c drivers\lptmr_driver.o
+ .text.lpTMR_DRV_IsRunning
+                0x00000000       0x2c drivers\lptmr_driver.o
+ .text.lpTMR_DRV_SetInterrupt
+                0x00000000       0x2c drivers\lptmr_driver.o
+ .text.lpTMR_DRV_GetCounterValueByCount
+                0x00000000       0x2c drivers\lptmr_driver.o
+ .text.lpTMR_DRV_StopCounter
+                0x00000000       0x20 drivers\lptmr_driver.o
+ .text.lpTMR_DRV_SetPinConfiguration
+                0x00000000       0x44 drivers\lptmr_driver.o
+ .text          0x00000000        0x0 drivers\lptmr_hw_access.o
+ .data          0x00000000        0x0 drivers\lptmr_hw_access.o
+ .bss           0x00000000        0x0 drivers\lptmr_hw_access.o
+ .text          0x00000000        0x0 drivers\osif_baremetal.o
+ .data          0x00000000        0x0 drivers\osif_baremetal.o
+ .bss           0x00000000        0x0 drivers\osif_baremetal.o
+ .text.osif_GetCurrentTickCount
+                0x00000000       0x14 drivers\osif_baremetal.o
+ .text.osif_UpdateTickConfig
+                0x00000000       0x68 drivers\osif_baremetal.o
+ .text.osif_DisableIrqGlobal
+                0x00000000        0xe drivers\osif_baremetal.o
+ .text.osif_EnableIrqGlobal
+                0x00000000        0xe drivers\osif_baremetal.o
+ .text.OSIF_TimeDelay
+                0x00000000       0x4c drivers\osif_baremetal.o
+ .text.OSIF_GetMilliseconds
+                0x00000000       0x10 drivers\osif_baremetal.o
+ .text.OSIF_MutexLock
+                0x00000000       0x14 drivers\osif_baremetal.o
+ .text.OSIF_MutexUnlock
+                0x00000000       0x12 drivers\osif_baremetal.o
+ .text.OSIF_MutexCreate
+                0x00000000       0x12 drivers\osif_baremetal.o
+ .text.OSIF_MutexDestroy
+                0x00000000       0x12 drivers\osif_baremetal.o
+ .text.OSIF_SemaWait
+                0x00000000       0xba drivers\osif_baremetal.o
+ .text.OSIF_SemaPost
+                0x00000000       0x48 drivers\osif_baremetal.o
+ .text.OSIF_SemaCreate
+                0x00000000       0x28 drivers\osif_baremetal.o
+ .text.OSIF_SemaDestroy
+                0x00000000       0x12 drivers\osif_baremetal.o
+ .data.first_init.0
+                0x00000000        0x1 drivers\osif_baremetal.o
+ .text          0x00000000        0x0 drivers\pins_driver.o
+ .data          0x00000000        0x0 drivers\pins_driver.o
+ .bss           0x00000000        0x0 drivers\pins_driver.o
+ .text.PINS_GPIO_GetPinsDirection
+                0x00000000       0x14 drivers\pins_driver.o
+ .text.PINS_GPIO_SetPinDirection
+                0x00000000       0x42 drivers\pins_driver.o
+ .text.PINS_GPIO_SetPinsDirection
+                0x00000000       0x18 drivers\pins_driver.o
+ .text.PINS_GPIO_SetPortInputDisable
+                0x00000000       0x1a drivers\pins_driver.o
+ .text.PINS_GPIO_GetPortInputDisable
+                0x00000000       0x16 drivers\pins_driver.o
+ .text.PINS_GPIO_WritePin
+                0x00000000       0x42 drivers\pins_driver.o
+ .text.PINS_GPIO_WritePins
+                0x00000000       0x18 drivers\pins_driver.o
+ .text.PINS_GPIO_GetPinsOutput
+                0x00000000       0x1c drivers\pins_driver.o
+ .text.PINS_GPIO_SetPins
+                0x00000000       0x18 drivers\pins_driver.o
+ .text.PINS_GPIO_ClearPins
+                0x00000000       0x18 drivers\pins_driver.o
+ .text.PINS_GPIO_TogglePins
+                0x00000000       0x18 drivers\pins_driver.o
+ .text.PINS_GPIO_ReadPins
+                0x00000000       0x1c drivers\pins_driver.o
+ .text.PINS_SetPinIntSel
+                0x00000000       0x44 drivers\pins_driver.o
+ .text.PINS_GetPinIntSel
+                0x00000000       0x2a drivers\pins_driver.o
+ .text.PINS_ClearPinIntFlagCmd
+                0x00000000       0x20 drivers\pins_driver.o
+ .text.PINS_EnableDigitalFilter
+                0x00000000       0x2e drivers\pins_driver.o
+ .text.PINS_DisableDigitalFilter
+                0x00000000       0x30 drivers\pins_driver.o
+ .text.PINS_ConfigDigitalFilter
+                0x00000000       0x58 drivers\pins_driver.o
+ .text.PINS_GetPortIntFlag
+                0x00000000       0x18 drivers\pins_driver.o
+ .text.PINS_ClearPortIntFlagCmd
+                0x00000000       0x18 drivers\pins_driver.o
+ .text.PINS_SetPullSel
+                0x00000000       0x90 drivers\pins_driver.o
+ .text.PINS_DRV_SetPullSel
+                0x00000000       0x24 drivers\pins_driver.o
+ .text.PINS_DRV_SetMuxModeSel
+                0x00000000       0x24 drivers\pins_driver.o
+ .text.PINS_DRV_SetPinIntSel
+                0x00000000       0x24 drivers\pins_driver.o
+ .text.PINS_DRV_GetPinIntSel
+                0x00000000       0x20 drivers\pins_driver.o
+ .text.PINS_DRV_ClearPinIntFlagCmd
+                0x00000000       0x1e drivers\pins_driver.o
+ .text.PINS_DRV_EnableDigitalFilter
+                0x00000000       0x1e drivers\pins_driver.o
+ .text.PINS_DRV_DisableDigitalFilter
+                0x00000000       0x1e drivers\pins_driver.o
+ .text.PINS_DRV_ConfigDigitalFilter
+                0x00000000       0x20 drivers\pins_driver.o
+ .text.PINS_DRV_GetPortIntFlag
+                0x00000000       0x1a drivers\pins_driver.o
+ .text.PINS_DRV_ClearPortIntFlagCmd
+                0x00000000       0x18 drivers\pins_driver.o
+ .text.PINS_DRV_GetPinsDirection
+                0x00000000       0x1a drivers\pins_driver.o
+ .text.PINS_DRV_SetPinDirection
+                0x00000000       0x24 drivers\pins_driver.o
+ .text.PINS_DRV_SetPinsDirection
+                0x00000000       0x1e drivers\pins_driver.o
+ .text.PINS_DRV_SetPortInputDisable
+                0x00000000       0x1e drivers\pins_driver.o
+ .text.PINS_DRV_GetPortInputDisable
+                0x00000000       0x1a drivers\pins_driver.o
+ .text.PINS_DRV_WritePin
+                0x00000000       0x24 drivers\pins_driver.o
+ .text.PINS_DRV_WritePins
+                0x00000000       0x1e drivers\pins_driver.o
+ .text.PINS_DRV_GetPinsOutput
+                0x00000000       0x1a drivers\pins_driver.o
+ .text.PINS_DRV_SetPins
+                0x00000000       0x1e drivers\pins_driver.o
+ .text.PINS_DRV_ClearPins
+                0x00000000       0x1e drivers\pins_driver.o
+ .text.PINS_DRV_TogglePins
+                0x00000000       0x1e drivers\pins_driver.o
+ .text.PINS_DRV_ReadPins
+                0x00000000       0x1a drivers\pins_driver.o
+ .text          0x00000000        0x0 drivers\pins_port_hw_access.o
+ .data          0x00000000        0x0 drivers\pins_port_hw_access.o
+ .bss           0x00000000        0x0 drivers\pins_port_hw_access.o
+ .text.PINS_SetMuxModeSel
+                0x00000000       0x48 drivers\pins_port_hw_access.o
+ .text          0x00000000        0x0 drivers\printf.o
+ .data          0x00000000        0x0 drivers\printf.o
+ .bss           0x00000000        0x0 drivers\printf.o
+ .rodata.hex_asc_table
+                0x00000000       0x10 drivers\printf.o
+ .text.printf_str
+                0x00000000       0x32 drivers\printf.o
+ .text.printf_hex
+                0x00000000       0x88 drivers\printf.o
+ .text.printf_dec
+                0x00000000       0x8c drivers\printf.o
+ .text.PRINTF   0x00000000      0x138 drivers\printf.o
+ .debug_info    0x00000000      0x21c drivers\printf.o
+ .debug_abbrev  0x00000000      0x110 drivers\printf.o
+ .debug_aranges
+                0x00000000       0x38 drivers\printf.o
+ .debug_ranges  0x00000000       0x28 drivers\printf.o
+ .debug_line    0x00000000      0x233 drivers\printf.o
+ .debug_str     0x00000000      0x253 drivers\printf.o
+ .comment       0x00000000       0x4a drivers\printf.o
+ .debug_frame   0x00000000       0x90 drivers\printf.o
+ .ARM.attributes
+                0x00000000       0x2c drivers\printf.o
+ .text          0x00000000        0x0 drivers\uart_driver.o
+ .data          0x00000000        0x0 drivers\uart_driver.o
+ .bss           0x00000000        0x0 drivers\uart_driver.o
+ .text.UART_SetTransmitterCmd
+                0x00000000       0x50 drivers\uart_driver.o
+ .text.UART_SetReceiverCmd
+                0x00000000       0x50 drivers\uart_driver.o
+ .text.UART_SetBaudRateDivisor
+                0x00000000       0x32 drivers\uart_driver.o
+ .text.UART_GetBaudRateDivisor
+                0x00000000       0x1c drivers\uart_driver.o
+ .text.UART_SetOversamplingRatio
+                0x00000000       0x3c drivers\uart_driver.o
+ .text.UART_GetOversamplingRatio
+                0x00000000       0x1e drivers\uart_driver.o
+ .text.UART_EnableBothEdgeSamplingCmd
+                0x00000000       0x1e drivers\uart_driver.o
+ .text.UART_SetStopBitCount
+                0x00000000       0x30 drivers\uart_driver.o
+ .text.UART_SetTxDmaCmd
+                0x00000000       0x2c drivers\uart_driver.o
+ .text.UART_SetRxDmaCmd
+                0x00000000       0x2c drivers\uart_driver.o
+ .text.UART_Putchar
+                0x00000000       0x1e drivers\uart_driver.o
+ .text.UART_Getchar
+                0x00000000       0x1c drivers\uart_driver.o
+ .text.UART_DRV_ClearErrorFlags
+                0x00000000       0x28 drivers\uart_driver.o
+ .text.UART_SetLineIdleSize
+                0x00000000       0x3c drivers\uart_driver.o
+ .bss.s_uartStatePtr
+                0x00000000        0xc drivers\uart_driver.o
+ .rodata.s_uartBase
+                0x00000000        0xc drivers\uart_driver.o
+ .rodata.s_uartRxTxIrqId
+                0x00000000        0x3 drivers\uart_driver.o
+ .rodata.s_uartClkNames
+                0x00000000        0x3 drivers\uart_driver.o
+ .text.UART_DRV_GetDefaultConfig
+                0x00000000       0x3c drivers\uart_driver.o
+ .text.UART_DRV_Init
+                0x00000000      0x16c drivers\uart_driver.o
+ .text.UART_DRV_Deinit
+                0x00000000       0xb4 drivers\uart_driver.o
+ .text.UART_DRV_InstallRxCallback
+                0x00000000       0x38 drivers\uart_driver.o
+ .text.UART_DRV_InstallTxCallback
+                0x00000000       0x38 drivers\uart_driver.o
+ .text.UART_DRV_SendDataBlocking
+                0x00000000       0xbc drivers\uart_driver.o
+ .text.UART_DRV_SendDataPolling
+                0x00000000       0xac drivers\uart_driver.o
+ .text.UART_DRV_SendData
+                0x00000000       0x68 drivers\uart_driver.o
+ .text.UART_DRV_GetTransmitStatus
+                0x00000000       0x64 drivers\uart_driver.o
+ .text.UART_DRV_AbortSendingData
+                0x00000000       0x5c drivers\uart_driver.o
+ .text.UART_DRV_ReceiveDataBlocking
+                0x00000000       0xbc drivers\uart_driver.o
+ .text.UART_DRV_ReceiveDataPolling
+                0x00000000      0x1c4 drivers\uart_driver.o
+ .text.UART_DRV_ReceiveData
+                0x00000000       0x68 drivers\uart_driver.o
+ .text.UART_DRV_GetReceiveStatus
+                0x00000000       0x64 drivers\uart_driver.o
+ .text.UART_DRV_AbortReceivingData
+                0x00000000       0x5c drivers\uart_driver.o
+ .text.UART_DRV_SetBaudRate
+                0x00000000      0x198 drivers\uart_driver.o
+ .text.UART_DRV_GetBaudRate
+                0x00000000       0x80 drivers\uart_driver.o
+ .text.UART_DRV_SetTxBuffer
+                0x00000000       0x30 drivers\uart_driver.o
+ .text.UART_DRV_SetRxBuffer
+                0x00000000       0x30 drivers\uart_driver.o
+ .text.UART_DRV_SetLineIdleDetect
+                0x00000000       0x4c drivers\uart_driver.o
+ .text.UART_DRV_IRQHandler
+                0x00000000       0x94 drivers\uart_driver.o
+ .text.UART_DRV_RxIrqHandler
+                0x00000000       0xa0 drivers\uart_driver.o
+ .text.UART_DRV_TxEmptyIrqHandler
+                0x00000000       0xb0 drivers\uart_driver.o
+ .text.UART_DRV_TxCompleteIrqHandler
+                0x00000000       0x5c drivers\uart_driver.o
+ .text.UART_DRV_ErrIrqHandler
+                0x00000000      0x194 drivers\uart_driver.o
+ .text.UART_DRV_StartSendDataUsingInt
+                0x00000000       0x70 drivers\uart_driver.o
+ .text.UART_DRV_StartSendDataUsingDma
+                0x00000000       0xb4 drivers\uart_driver.o
+ .text.UART_DRV_CompleteSendDataUsingInt
+                0x00000000       0x7c drivers\uart_driver.o
+ .text.UART_DRV_TxDmaCallback
+                0x00000000       0xcc drivers\uart_driver.o
+ .text.UART_DRV_StartReceiveDataUsingInt
+                0x00000000       0x78 drivers\uart_driver.o
+ .text.UART_DRV_StartReceiveDataUsingDma
+                0x00000000       0xc0 drivers\uart_driver.o
+ .text.UART_DRV_CompleteReceiveDataUsingInt
+                0x00000000       0x8c drivers\uart_driver.o
+ .text.UART_DRV_RxDmaCallback
+                0x00000000       0xf8 drivers\uart_driver.o
+ .text.UART_DRV_PutData
+                0x00000000       0xb8 drivers\uart_driver.o
+ .text.UART_DRV_GetData
+                0x00000000       0xb0 drivers\uart_driver.o
+ .text.UART_DRV_StopTxDma
+                0x00000000       0x84 drivers\uart_driver.o
+ .text.UART_DRV_StopRxDma
+                0x00000000       0x94 drivers\uart_driver.o
+ .debug_info    0x00000000     0x1c4e drivers\uart_driver.o
+ .debug_abbrev  0x00000000      0x2b9 drivers\uart_driver.o
+ .debug_aranges
+                0x00000000      0x1b0 drivers\uart_driver.o
+ .debug_ranges  0x00000000      0x1a0 drivers\uart_driver.o
+ .debug_line    0x00000000     0x103f drivers\uart_driver.o
+ .debug_str     0x00000000     0x1a83 drivers\uart_driver.o
+ .comment       0x00000000       0x4a drivers\uart_driver.o
+ .debug_frame   0x00000000      0x680 drivers\uart_driver.o
+ .ARM.attributes
+                0x00000000       0x2c drivers\uart_driver.o
+ .text          0x00000000        0x0 drivers\uart_hw_access.o
+ .data          0x00000000        0x0 drivers\uart_hw_access.o
+ .bss           0x00000000        0x0 drivers\uart_hw_access.o
+ .text.UART_Init
+                0x00000000       0x40 drivers\uart_hw_access.o
+ .text.UART_SetBitCountPerChar
+                0x00000000       0x4e drivers\uart_hw_access.o
+ .text.UART_SetParityMode
+                0x00000000       0x48 drivers\uart_hw_access.o
+ .text.UART_Putchar9
+                0x00000000       0x1e drivers\uart_hw_access.o
+ .text.UART_Putchar10
+                0x00000000       0x1e drivers\uart_hw_access.o
+ .text.UART_Getchar9
+                0x00000000       0x1c drivers\uart_hw_access.o
+ .text.UART_Getchar10
+                0x00000000       0x1c drivers\uart_hw_access.o
+ .text.UART_SetIntMode
+                0x00000000       0x48 drivers\uart_hw_access.o
+ .text.UART_GetIntMode
+                0x00000000       0x26 drivers\uart_hw_access.o
+ .text.UART_GetStatusFlag
+                0x00000000       0x26 drivers\uart_hw_access.o
+ .text.UART_ClearStatusFlag
+                0x00000000       0x2a drivers\uart_hw_access.o
+ .text.UART_SetErrorInterrupts
+                0x00000000       0x4e drivers\uart_hw_access.o
+ .debug_info    0x00000000      0x725 drivers\uart_hw_access.o
+ .debug_abbrev  0x00000000      0x136 drivers\uart_hw_access.o
+ .debug_aranges
+                0x00000000       0x78 drivers\uart_hw_access.o
+ .debug_ranges  0x00000000       0x68 drivers\uart_hw_access.o
+ .debug_line    0x00000000      0x3d7 drivers\uart_hw_access.o
+ .debug_str     0x00000000      0xd49 drivers\uart_hw_access.o
+ .comment       0x00000000       0x4a drivers\uart_hw_access.o
+ .debug_frame   0x00000000      0x190 drivers\uart_hw_access.o
+ .ARM.attributes
+                0x00000000       0x2c drivers\uart_hw_access.o
+ .text          0x00000000        0x0 drivers\uart_irq.o
+ .data          0x00000000        0x0 drivers\uart_irq.o
+ .bss           0x00000000        0x0 drivers\uart_irq.o
+ .text.UART0_IrqHandler
+                0x00000000       0x10 drivers\uart_irq.o
+ .text.UART1_IrqHandler
+                0x00000000       0x10 drivers\uart_irq.o
+ .text.UART2_IrqHandler
+                0x00000000       0x10 drivers\uart_irq.o
+ .data.g_uartIsr
+                0x00000000        0xc drivers\uart_irq.o
+ .debug_info    0x00000000       0xdf drivers\uart_irq.o
+ .debug_abbrev  0x00000000       0x97 drivers\uart_irq.o
+ .debug_aranges
+                0x00000000       0x30 drivers\uart_irq.o
+ .debug_ranges  0x00000000       0x20 drivers\uart_irq.o
+ .debug_line    0x00000000      0x11e drivers\uart_irq.o
+ .debug_str     0x00000000      0x221 drivers\uart_irq.o
+ .comment       0x00000000       0x4a drivers\uart_irq.o
+ .debug_frame   0x00000000       0x64 drivers\uart_irq.o
+ .ARM.attributes
+                0x00000000       0x2c drivers\uart_irq.o
+ .text          0x00000000        0x0 src\LED_Data.o
+ .data          0x00000000        0x0 src\LED_Data.o
+ .bss           0x00000000        0x0 src\LED_Data.o
+ .text          0x00000000        0x0 src\WS2812B.o
+ .data          0x00000000        0x0 src\WS2812B.o
+ .bss           0x00000000        0x0 src\WS2812B.o
+ .bss.Data_Buffer
+                0x00000000      0x190 src\WS2812B.o
+ .bss.Data_Send_Cnt
+                0x00000000        0x2 src\WS2812B.o
+ .bss.Data_Send_max
+                0x00000000        0x2 src\WS2812B.o
+ .bss.rxBuffer  0x00000000       0x14 src\WS2812B.o
+ .text.delay_ms
+                0x00000000       0x30 src\WS2812B.o
+ .text.WS2812B_Data_To_SPI
+                0x00000000      0x108 src\WS2812B.o
+ .data          0x00000000        0x0 startup\YTM32B1LE0_startup_gcc.o
+ .bss           0x00000000        0x0 startup\YTM32B1LE0_startup_gcc.o
+ .text          0x00000000        0x0 startup\startup.o
+ .data          0x00000000        0x0 startup\startup.o
+ .bss           0x00000000        0x0 startup\startup.o
+ .rodata.s_vectors
+                0x00000000        0x4 startup\startup.o
+ .text          0x00000000        0x0 startup\system_YTM32B1LE0.o
+ .data          0x00000000        0x0 startup\system_YTM32B1LE0.o
+ .bss           0x00000000        0x0 startup\system_YTM32B1LE0.o
+ .text.SystemCoreClockUpdate
+                0x00000000        0xa startup\system_YTM32B1LE0.o
+ .text.SystemSoftwareReset
+                0x00000000       0x44 startup\system_YTM32B1LE0.o
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_aeabi_uldivmod.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_aeabi_uldivmod.o)
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_muldi3.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_muldi3.o)
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
+ .ARM.extab     0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzdi2.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzdi2.o)
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzsi2.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzsi2.o)
+ .text          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-exit.o)
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-exit.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-exit.o)
+ .text.exit     0x00000000       0x20 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-exit.o)
+ .debug_frame   0x00000000       0x28 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-exit.o)
+ .ARM.attributes
+                0x00000000       0x2c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-exit.o)
+ .text          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-impure.o)
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-impure.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-impure.o)
+ .data._impure_ptr
+                0x00000000        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-impure.o)
+ .text          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-init.o)
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-init.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-init.o)
+ .text.__libc_init_array
+                0x00000000       0x44 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-init.o)
+ .debug_frame   0x00000000       0x2c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-init.o)
+ .ARM.attributes
+                0x00000000       0x2c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-init.o)
+ .text          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-memset.o)
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-memset.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-memset.o)
+ .text.memset   0x00000000       0xa8 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-memset.o)
+ .debug_frame   0x00000000       0x30 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-memset.o)
+ .ARM.attributes
+                0x00000000       0x2c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-memset.o)
+ .text          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__call_atexit.o)
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__call_atexit.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__call_atexit.o)
+ .text.__call_exitprocs
+                0x00000000       0xf8 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__call_atexit.o)
+ .text          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-atexit.o)
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-atexit.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-atexit.o)
+ .text          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-fini.o)
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-fini.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-fini.o)
+ .text          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .text.__retarget_lock_init
+                0x00000000        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .text.__retarget_lock_init_recursive
+                0x00000000        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .text.__retarget_lock_close
+                0x00000000        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .text.__retarget_lock_close_recursive
+                0x00000000        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .text.__retarget_lock_acquire
+                0x00000000        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .text.__retarget_lock_try_acquire
+                0x00000000        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .text.__retarget_lock_try_acquire_recursive
+                0x00000000        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .text.__retarget_lock_release
+                0x00000000        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .bss.__lock___arc4random_mutex
+                0x00000000        0x1 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .bss.__lock___at_quick_exit_mutex
+                0x00000000        0x1 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .bss.__lock___dd_hash_mutex
+                0x00000000        0x1 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .bss.__lock___env_recursive_mutex
+                0x00000000        0x1 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .bss.__lock___malloc_recursive_mutex
+                0x00000000        0x1 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .bss.__lock___sfp_recursive_mutex
+                0x00000000        0x1 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .bss.__lock___sinit_recursive_mutex
+                0x00000000        0x1 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .bss.__lock___tz_mutex
+                0x00000000        0x1 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .text          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__atexit.o)
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__atexit.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__atexit.o)
+ .text          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtend.o
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtend.o
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtend.o
+ .rodata        0x00000000       0x24 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtend.o
+ .eh_frame      0x00000000        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtend.o
+ .ARM.attributes
+                0x00000000       0x2c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtend.o
+ .text          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtn.o
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtn.o
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtn.o
+ .init          0x00000000        0x8 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtn.o
+ .fini          0x00000000        0x8 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtn.o
+ .ARM.attributes
+                0x00000000       0x1e d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtn.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+m_interrupts     0x00000000         0x000000c0         xr
+m_text           0x000000c0         0x0001ff40         xr
+m_custom         0x20000000         0x00000000         rw
+m_data           0x20000000         0x00004000         rw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crti.o
+LOAD d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+LOAD d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+LOAD app\main.o
+LOAD board\clock_config.o
+LOAD board\peripherals_config.o
+LOAD board\pin_mux.o
+LOAD drivers\clock_YTM32B1Lx.o
+LOAD drivers\dma_driver.o
+LOAD drivers\dma_hw_access.o
+LOAD drivers\dma_irq.o
+LOAD drivers\interrupt_manager.o
+LOAD drivers\lptmr_driver.o
+LOAD drivers\lptmr_hw_access.o
+LOAD drivers\osif_baremetal.o
+LOAD drivers\pins_driver.o
+LOAD drivers\pins_port_hw_access.o
+LOAD drivers\printf.o
+LOAD drivers\uart_driver.o
+LOAD drivers\uart_hw_access.o
+LOAD drivers\uart_irq.o
+LOAD src\LED_Data.o
+LOAD src\WS2812B.o
+LOAD startup\YTM32B1LE0_startup_gcc.o
+LOAD startup\startup.o
+LOAD startup\system_YTM32B1LE0.o
+START GROUP
+LOAD d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a
+LOAD d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a
+LOAD d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libc.a
+END GROUP
+LOAD d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtend.o
+LOAD d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtn.o
+                0x00000000                HEAP_SIZE = DEFINED (__heap_size__)?__heap_size__:0x0
+                0x00000800                STACK_SIZE = DEFINED (__stack_size__)?__stack_size__:0x800
+                0x000000c0                M_VECTOR_RAM_SIZE = DEFINED (__flash_vector_table__)?0x0:0xc0
+
+.interrupts     0x00000000       0xc0
+                0x00000000                __VECTOR_TABLE = .
+                0x00000000                __interrupts_start__ = .
+                0x00000000                . = ALIGN (0x4)
+ *(.isr_vector)
+ .isr_vector    0x00000000       0xc0 startup\YTM32B1LE0_startup_gcc.o
+                0x00000000                __isr_vector
+                0x000000c0                __interrupts_end__ = .
+                0x000000c0                . = ALIGN (0x4)
+
+.text           0x000000c0     0x3738
+                0x000000c0                . = ALIGN (0x4)
+ *(.text)
+ .text          0x000000c0       0x48 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+ .text          0x00000108       0x60 startup\YTM32B1LE0_startup_gcc.o
+                0x00000108                Reset_Handler
+                0x00000164                Reserved0_Handler
+                0x00000164                I2C0_IRQHandler
+                0x00000164                HardFault_Handler
+                0x00000164                PCU_CMU_IRQHandler
+                0x00000164                PendSV_Handler
+                0x00000164                NMI_Handler
+                0x00000164                eTMR0_CH_0_7_IRQHandler
+                0x00000164                I2C1_IRQHandler
+                0x00000164                UART1_IRQHandler
+                0x00000164                Reserved7_Handler
+                0x00000164                Reserved1_Handler
+                0x00000164                UART0_IRQHandler
+                0x00000164                ADC0_IRQHandler
+                0x00000164                WDG_IRQHandler
+                0x00000164                SPI1_IRQHandler
+                0x00000164                DefaultISR
+                0x00000164                CAN0_ORed_16_31_MB_IRQHandler
+                0x00000164                Reserved2_Handler
+                0x00000164                eTMR0_FAULT_IRQHandler
+                0x00000164                RTC_IRQHandler
+                0x00000164                GPIO_IRQHandler
+                0x00000164                CAN0_ORed_Err_Wakeup_IRQHandler
+                0x00000164                UART2_IRQHandler
+                0x00000164                Reserved8_Handler
+                0x00000164                EMU_IRQHandler
+                0x00000164                eTMR1_IRQHandler
+                0x00000164                pTMR0_IRQHandler
+                0x00000164                Reserved9_IRQHandler
+                0x00000164                EFM_IRQHandler
+                0x00000164                SPI2_IRQHandler
+                0x00000164                ACMP0_IRQHandler
+                0x00000164                SVC_Handler
+                0x00000164                eTMR2_IRQHandler
+                0x00000164                eTMR0_OVERFLOW_IRQHandler
+                0x00000164                Reserved4_Handler
+                0x00000164                Reserved3_Handler
+                0x00000164                SPI0_IRQHandler
+                0x00000164                CAN0_ORed_0_15_MB_IRQHandler
+                0x00000164                Reserved6_Handler
+                0x00000164                Reserved5_Handler
+ .text          0x00000168      0x114 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+                0x00000168                __aeabi_uidiv
+                0x00000168                __udivsi3
+                0x00000274                __aeabi_uidivmod
+ .text          0x0000027c        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
+                0x0000027c                __aeabi_idiv0
+                0x0000027c                __aeabi_ldiv0
+ .text          0x00000280       0x40 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_aeabi_uldivmod.o)
+                0x00000280                __aeabi_uldivmod
+ .text          0x000002c0       0x5c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_muldi3.o)
+                0x000002c0                __muldi3
+                0x000002c0                __aeabi_lmul
+ .text          0x0000031c      0x198 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
+                0x0000031c                __udivmoddi4
+ .text          0x000004b4       0x18 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzdi2.o)
+                0x000004b4                __clzdi2
+ .text          0x000004cc       0x3c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzsi2.o)
+                0x000004cc                __clzsi2
+ *(.text*)
+ .text.lpTMR0_IRQHandler
+                0x00000508       0x30 app\main.o
+                0x00000508                lpTMR0_IRQHandler
+ .text.main     0x00000538       0xa0 app\main.o
+                0x00000538                main
+ .text.IPC_SetPeripheralClockControl
+                0x000005d8       0x68 drivers\clock_YTM32B1Lx.o
+ .text.IPC_SetClockMode
+                0x00000640       0x84 drivers\clock_YTM32B1Lx.o
+ .text.SCU_SetSysClkDiv
+                0x000006c4       0x40 drivers\clock_YTM32B1Lx.o
+ .text.SCU_GetSysClkDiv
+                0x00000704       0x1e drivers\clock_YTM32B1Lx.o
+ *fill*         0x00000722        0x2 
+ .text.SCU_SetFastBusClkDiv
+                0x00000724       0x40 drivers\clock_YTM32B1Lx.o
+ .text.SCU_GetFastBusClkDiv
+                0x00000764       0x1e drivers\clock_YTM32B1Lx.o
+ .text.SCU_SetSlowBusClkDiv
+                0x00000782       0x38 drivers\clock_YTM32B1Lx.o
+ .text.SCU_GetSlowBusClkDiv
+                0x000007ba       0x1c drivers\clock_YTM32B1Lx.o
+ .text.SCU_SetSysClkSrc
+                0x000007d6       0x38 drivers\clock_YTM32B1Lx.o
+ .text.SCU_GetSysClkSrc
+                0x0000080e       0x1c drivers\clock_YTM32B1Lx.o
+ .text.SCU_SetClkOutSrc
+                0x0000082a       0x38 drivers\clock_YTM32B1Lx.o
+ *fill*         0x00000862        0x2 
+ .text.SCU_SetClkOutDiv
+                0x00000864       0x40 drivers\clock_YTM32B1Lx.o
+ .text.SCU_EnableFxosc
+                0x000008a4       0x3e drivers\clock_YTM32B1Lx.o
+ .text.SCU_SetFxoscBypassMode
+                0x000008e2       0x40 drivers\clock_YTM32B1Lx.o
+ *fill*         0x00000922        0x2 
+ .text.SCU_SetFxoscOutDelay
+                0x00000924       0x40 drivers\clock_YTM32B1Lx.o
+ .text.SCU_SetFxoscGain
+                0x00000964       0x40 drivers\clock_YTM32B1Lx.o
+ .text.SCU_EnableSxosc
+                0x000009a4       0x3e drivers\clock_YTM32B1Lx.o
+ .text.SCU_SxoscDeepSleepEnable
+                0x000009e2       0x3e drivers\clock_YTM32B1Lx.o
+ .text.SCU_SxoscStandbyEnable
+                0x00000a20       0x3e drivers\clock_YTM32B1Lx.o
+ .text.SCU_SetSxoscBypassMode
+                0x00000a5e       0x40 drivers\clock_YTM32B1Lx.o
+ *fill*         0x00000a9e        0x2 
+ .text.SCU_SetSxoscGain
+                0x00000aa0       0x40 drivers\clock_YTM32B1Lx.o
+ .text.SCU_SircDeepSleepEnable
+                0x00000ae0       0x3e drivers\clock_YTM32B1Lx.o
+ .text.SCU_SircStandbyEnable
+                0x00000b1e       0x3e drivers\clock_YTM32B1Lx.o
+ .text.SCU_EnableFirc
+                0x00000b5c       0x3e drivers\clock_YTM32B1Lx.o
+ .text.SCU_FircDeepSleepEnable
+                0x00000b9a       0x3e drivers\clock_YTM32B1Lx.o
+ .text.SCU_GetFIRCValid
+                0x00000bd8       0x1e drivers\clock_YTM32B1Lx.o
+ .text.SCU_GetFXOSCValid
+                0x00000bf6       0x1e drivers\clock_YTM32B1Lx.o
+ .text.SCU_GetDividerStable
+                0x00000c14       0x24 drivers\clock_YTM32B1Lx.o
+ .text.SCU_SetCmuChEnable
+                0x00000c38       0x50 drivers\clock_YTM32B1Lx.o
+ .text.SCU_SetCmuChResetEnable
+                0x00000c88       0x54 drivers\clock_YTM32B1Lx.o
+ .text.SCU_SetCmuChCompHigh
+                0x00000cdc       0x30 drivers\clock_YTM32B1Lx.o
+ .text.SCU_SetCmuChCompLow
+                0x00000d0c       0x34 drivers\clock_YTM32B1Lx.o
+ .text.CLOCK_DRV_Init
+                0x00000d40       0x52 drivers\clock_YTM32B1Lx.o
+                0x00000d40                CLOCK_DRV_Init
+ *fill*         0x00000d92        0x2 
+ .text.CLOCK_SYS_SetScuConfiguration
+                0x00000d94      0x2ec drivers\clock_YTM32B1Lx.o
+ .text.CLOCK_SYS_SetCmuChannelConfiguration
+                0x00001080       0x60 drivers\clock_YTM32B1Lx.o
+ .text.CLOCK_SYS_ConfigureSystemClock
+                0x000010e0       0x5c drivers\clock_YTM32B1Lx.o
+ .text.CLOCK_SCU_WaitDividerStable
+                0x0000113c       0x40 drivers\clock_YTM32B1Lx.o
+ .text.CLOCK_SCU_WaitFIRCValid
+                0x0000117c       0x40 drivers\clock_YTM32B1Lx.o
+ .text.CLOCK_SCU_WaitFXOSCValid
+                0x000011bc       0x40 drivers\clock_YTM32B1Lx.o
+ .text.CLOCK_SYS_SetIpcConfiguration
+                0x000011fc       0x90 drivers\clock_YTM32B1Lx.o
+ .text.CLOCK_DRV_GetFreq
+                0x0000128c      0x1e0 drivers\clock_YTM32B1Lx.o
+                0x0000128c                CLOCK_DRV_GetFreq
+ .text.CLOCK_SYS_Init
+                0x0000146c       0x50 drivers\clock_YTM32B1Lx.o
+                0x0000146c                CLOCK_SYS_Init
+ .text.CLOCK_SYS_UpdateConfiguration
+                0x000014bc      0x1f4 drivers\clock_YTM32B1Lx.o
+                0x000014bc                CLOCK_SYS_UpdateConfiguration
+ .text.CLOCK_SYS_GetFreq
+                0x000016b0       0x26 drivers\clock_YTM32B1Lx.o
+                0x000016b0                CLOCK_SYS_GetFreq
+ .text.CLOCK_SYS_SetConfiguration
+                0x000016d6       0x1a drivers\clock_YTM32B1Lx.o
+                0x000016d6                CLOCK_SYS_SetConfiguration
+ .text.DMA_ClearErrorIntStatusFlag
+                0x000016f0       0x26 drivers\dma_driver.o
+ .text.DMA_ClearDoneStatusFlag
+                0x00001716       0x26 drivers\dma_driver.o
+ .text.DMA_ClearIntStatusFlag
+                0x0000173c       0x26 drivers\dma_driver.o
+ *fill*         0x00001762        0x2 
+ .text.DMA_DRV_ClearIntStatus
+                0x00001764       0x54 drivers\dma_driver.o
+ .text.DMA_DRV_IRQHandler
+                0x000017b8       0x50 drivers\dma_driver.o
+                0x000017b8                DMA_DRV_IRQHandler
+ .text.DMA_DRV_ErrorIRQHandler
+                0x00001808       0x98 drivers\dma_driver.o
+                0x00001808                DMA_DRV_ErrorIRQHandler
+ .text.DMA_DRV_GetDmaRegBaseAddr
+                0x000018a0       0x18 drivers\dma_driver.o
+                0x000018a0                DMA_DRV_GetDmaRegBaseAddr
+ .text.DMA_SetDmaRequestCmd
+                0x000018b8       0x54 drivers\dma_hw_access.o
+                0x000018b8                DMA_SetDmaRequestCmd
+ .text.DMA_GetErrorIntStatusFlag
+                0x0000190c       0x14 drivers\dma_irq.o
+ .text.DMA0_IRQHandler
+                0x00001920       0x10 drivers\dma_irq.o
+                0x00001920                DMA0_IRQHandler
+ .text.DMA1_IRQHandler
+                0x00001930       0x10 drivers\dma_irq.o
+                0x00001930                DMA1_IRQHandler
+ .text.DMA2_IRQHandler
+                0x00001940       0x10 drivers\dma_irq.o
+                0x00001940                DMA2_IRQHandler
+ .text.DMA3_IRQHandler
+                0x00001950       0x10 drivers\dma_irq.o
+                0x00001950                DMA3_IRQHandler
+ .text.DMA_Error_IRQHandler
+                0x00001960       0x60 drivers\dma_irq.o
+                0x00001960                DMA_Error_IRQHandler
+ .text.__NVIC_EnableIRQ
+                0x000019c0       0x34 drivers\interrupt_manager.o
+ .text.INT_SYS_EnableIRQ
+                0x000019f4       0x20 drivers\interrupt_manager.o
+                0x000019f4                INT_SYS_EnableIRQ
+ .text.INT_SYS_EnableIRQGlobal
+                0x00001a14       0x2c drivers\interrupt_manager.o
+                0x00001a14                INT_SYS_EnableIRQGlobal
+ .text.INT_SYS_DisableIRQGlobal
+                0x00001a40       0x1c drivers\interrupt_manager.o
+                0x00001a40                INT_SYS_DisableIRQGlobal
+ .text.lpTMR_SetDmaRequest
+                0x00001a5c       0x3e drivers\lptmr_driver.o
+ .text.lpTMR_ClearCompareFlag
+                0x00001a9a       0x24 drivers\lptmr_driver.o
+ .text.lpTMR_SetInterrupt
+                0x00001abe       0x3e drivers\lptmr_driver.o
+ .text.lpTMR_SetPinSelect
+                0x00001afc       0x3a drivers\lptmr_driver.o
+ .text.lpTMR_SetPinPolarity
+                0x00001b36       0x3a drivers\lptmr_driver.o
+ .text.lpTMR_SetFreeRunning
+                0x00001b70       0x3e drivers\lptmr_driver.o
+ .text.lpTMR_SetWorkMode
+                0x00001bae       0x3a drivers\lptmr_driver.o
+ .text.lpTMR_Enable
+                0x00001be8       0x2c drivers\lptmr_driver.o
+ .text.lpTMR_SetPrescaler
+                0x00001c14       0x3a drivers\lptmr_driver.o
+ .text.lpTMR_SetBypass
+                0x00001c4e       0x3e drivers\lptmr_driver.o
+ .text.lpTMR_SetCompareValue
+                0x00001c8c       0x34 drivers\lptmr_driver.o
+ .text.lptmr_us2nn
+                0x00001cc0       0x5c drivers\lptmr_driver.o
+ .text.lptmr_compute_nticks
+                0x00001d1c       0x76 drivers\lptmr_driver.o
+ .text.nticks2compare_ticks
+                0x00001d92       0x72 drivers\lptmr_driver.o
+ .text.lptmr_ChooseClkConfig
+                0x00001e04       0xd0 drivers\lptmr_driver.o
+ .text.lpTMR_DRV_Init
+                0x00001ed4       0x3c drivers\lptmr_driver.o
+                0x00001ed4                lpTMR_DRV_Init
+ .text.lpTMR_DRV_SetConfig
+                0x00001f10      0x13c drivers\lptmr_driver.o
+                0x00001f10                lpTMR_DRV_SetConfig
+ .text.lpTMR_DRV_ClearCompareFlag
+                0x0000204c       0x20 drivers\lptmr_driver.o
+                0x0000204c                lpTMR_DRV_ClearCompareFlag
+ .text.lpTMR_DRV_StartCounter
+                0x0000206c       0x20 drivers\lptmr_driver.o
+                0x0000206c                lpTMR_DRV_StartCounter
+ .text.lpTMR_Init
+                0x0000208c       0x42 drivers\lptmr_hw_access.o
+                0x0000208c                lpTMR_Init
+ *fill*         0x000020ce        0x2 
+ .text.osif_Tick
+                0x000020d0       0x18 drivers\osif_baremetal.o
+ .text.SysTick_Handler
+                0x000020e8        0xe drivers\osif_baremetal.o
+                0x000020e8                SysTick_Handler
+ .text.PINS_DRV_Init
+                0x000020f6       0x3e drivers\pins_driver.o
+                0x000020f6                PINS_DRV_Init
+ .text.PINS_GPIO_WritePin
+                0x00002134       0x42 drivers\pins_port_hw_access.o
+ *fill*         0x00002176        0x2 
+ .text.PINS_ConfigDigitalFilter
+                0x00002178       0x58 drivers\pins_port_hw_access.o
+ .text.PINS_Init
+                0x000021d0      0x200 drivers\pins_port_hw_access.o
+                0x000021d0                PINS_Init
+ .text.DelayNus
+                0x000023d0       0x5e src\WS2812B.o
+                0x000023d0                DelayNus
+ .text.WS2812B_Reset
+                0x0000242e       0x14 src\WS2812B.o
+                0x0000242e                WS2812B_Reset
+ *fill*         0x00002442        0x2 
+ .text.WS2812B_SendByte
+                0x00002444       0x74 src\WS2812B.o
+                0x00002444                WS2812B_SendByte
+ .text.WS2812B_SendData
+                0x000024b8       0x50 src\WS2812B.o
+                0x000024b8                WS2812B_SendData
+ .text.WS2812B_FrameSend
+                0x00002508       0x32 src\WS2812B.o
+                0x00002508                WS2812B_FrameSend
+ *fill*         0x0000253a        0x2 
+ .text.APT_LED_Control
+                0x0000253c       0xa0 src\WS2812B.o
+                0x0000253c                APT_LED_Control
+ .text.init_data_bss
+                0x000025dc      0x128 startup\startup.o
+                0x000025dc                init_data_bss
+ .text.SystemInit
+                0x00002704       0x68 startup\system_YTM32B1LE0.o
+                0x00002704                SystemInit
+ .text.startup.register_fini
+                0x0000276c       0x18 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__call_atexit.o)
+ .text.atexit   0x00002784       0x10 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-atexit.o)
+                0x00002784                atexit
+ .text.__libc_fini_array
+                0x00002794       0x28 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-fini.o)
+                0x00002794                __libc_fini_array
+ .text.__retarget_lock_acquire_recursive
+                0x000027bc        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+                0x000027bc                __retarget_lock_acquire_recursive
+ .text.__retarget_lock_release_recursive
+                0x000027c0        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+                0x000027c0                __retarget_lock_release_recursive
+ .text.__register_exitproc
+                0x000027c4       0xac d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__atexit.o)
+                0x000027c4                __register_exitproc
+ *(.rodata)
+ *(.rodata*)
+ .rodata.scuConfig
+                0x00002870       0x24 board\clock_config.o
+                0x00002870                scuConfig
+ .rodata.lptmrConfig
+                0x00002894       0x10 board\peripherals_config.o
+                0x00002894                lptmrConfig
+ .rodata.clockNameMappings
+                0x000028a4       0x58 drivers\clock_YTM32B1Lx.o
+                0x000028a4                clockNameMappings
+ .rodata.CLOCK_DRV_GetFreq
+                0x000028fc       0x18 drivers\clock_YTM32B1Lx.o
+ .rodata.Light_Data
+                0x00002914      0xed8 src\LED_Data.o
+                0x00002914                Light_Data
+ .rodata._global_impure_ptr
+                0x000037ec        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-impure.o)
+                0x000037ec                _global_impure_ptr
+ *(.init)
+ .init          0x000037f0        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crti.o
+                0x000037f0                _init
+ *(.fini)
+ .fini          0x000037f4        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crti.o
+                0x000037f4                _fini
+ *(.eh_frame)
+ .eh_frame      0x000037f8        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+                0x000037f8                . = ALIGN (0x4)
+
+.glue_7         0x000037f8        0x0
+ .glue_7        0x000037f8        0x0 linker stubs
+
+.glue_7t        0x000037f8        0x0
+ .glue_7t       0x000037f8        0x0 linker stubs
+
+.vfp11_veneer   0x000037f8        0x0
+ .vfp11_veneer  0x000037f8        0x0 linker stubs
+
+.v4_bx          0x000037f8        0x0
+ .v4_bx         0x000037f8        0x0 linker stubs
+
+.iplt           0x000037f8        0x0
+ .iplt          0x000037f8        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+
+.ARM            0x000037f8        0x8
+                0x000037f8                __exidx_start = .
+ *(.ARM.exidx*)
+ .ARM.exidx     0x000037f8        0x8 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
+                0x00003800                __exidx_end = .
+                0x00003800                __etext = .
+                0x00003800                __DATA_ROM = .
+
+.rel.dyn        0x00003800        0x0
+ .rel.iplt      0x00003800        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+
+.interrupts_ram
+                0x20000000       0xc0
+                0x20000000                . = ALIGN (0x4)
+                0x20000000                __VECTOR_RAM__ = .
+                0x20000000                __RAM_START = .
+                0x20000000                __interrupts_ram_start__ = .
+ *(.m_interrupts_ram)
+                0x200000c0                . = (. + M_VECTOR_RAM_SIZE)
+ *fill*         0x20000000       0xc0 
+                0x200000c0                . = ALIGN (0x4)
+                0x200000c0                __interrupts_ram_end__ = .
+                0x20000000                __VECTOR_RAM = DEFINED (__flash_vector_table__)?ORIGIN (m_interrupts):__VECTOR_RAM__
+                0x000000c0                __RAM_VECTOR_TABLE_SIZE = DEFINED (__flash_vector_table__)?0x0:(__interrupts_ram_end__ - __interrupts_ram_start__)
+
+.data           0x200000c0      0x46c load address 0x00003800
+                0x200000c0                . = ALIGN (0x4)
+                0x200000c0                __DATA_RAM = .
+                0x200000c0                __data_start__ = .
+ *(.data)
+ *(.data*)
+ .data.peripheralClockConfig0
+                0x200000c0        0x8 board\clock_config.o
+                0x200000c0                peripheralClockConfig0
+ .data.clockMan1_InitConfig0
+                0x200000c8       0x10 board\clock_config.o
+                0x200000c8                clockMan1_InitConfig0
+ .data.g_clockManConfigsArr
+                0x200000d8        0x4 board\clock_config.o
+                0x200000d8                g_clockManConfigsArr
+ .data.g_pin_mux_InitConfigArr0
+                0x200000dc       0x1c board\pin_mux.o
+                0x200000dc                g_pin_mux_InitConfigArr0
+ .data.SystemCoreClock
+                0x200000f8        0x4 startup\system_YTM32B1LE0.o
+                0x200000f8                SystemCoreClock
+ *fill*         0x200000fc        0x4 
+ .data.impure_data
+                0x20000100      0x428 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-impure.o)
+ .data.__atexit_recursive_mutex
+                0x20000528        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__call_atexit.o)
+                0x20000528                __atexit_recursive_mutex
+                0x2000052c                . = ALIGN (0x4)
+                0x2000052c                __data_end__ = .
+                0x00003c6c                __DATA_END = (__DATA_ROM + (__data_end__ - __data_start__))
+                0x00003c6c                __CODE_ROM = __DATA_END
+
+.igot.plt       0x2000052c        0x0 load address 0x00003c6c
+ .igot.plt      0x2000052c        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+
+.code           0x2000052c        0x0 load address 0x00003c6c
+                0x2000052c                . = ALIGN (0x4)
+                0x2000052c                __CODE_RAM = .
+                0x2000052c                __code_start__ = .
+                0x2000052c                __code_ram_start__ = .
+ *(.code_ram)
+                0x2000052c                . = ALIGN (0x4)
+                0x2000052c                __code_end__ = .
+                0x2000052c                __code_ram_end__ = .
+                0x00003c6c                __CODE_END = (__CODE_ROM + (__code_end__ - __code_start__))
+                0x00003c6c                __CUSTOM_ROM = __CODE_END
+
+.customSectionBlock
+                0x20000000        0x0 load address 0x00003c6c
+                0x20000000                __customSectionStart = .
+                0x20000000                __customSection_start__ = .
+ *(.customSection)
+                0x20000000                __customSection_end__ = .
+                0x00003c6c                __CUSTOM_END = (__CUSTOM_ROM + (__customSection_end__ - __customSection_start__))
+                0x00003c6c                __rom_end = __CUSTOM_END
+
+.preinit_array  0x2000052c        0x0 load address 0x00003c6c
+                0x2000052c                __preinit_array_start = .
+ *(.preinit_array)
+                0x2000052c                __preinit_array_end = .
+                0x00003c6c                __PREINIT_END = (__CUSTOM_END + (__preinit_array_end - __preinit_array_start))
+
+.init_array     0x2000052c        0xc load address 0x00003c6c
+                0x2000052c                __init_array_start = .
+ *(SORT_BY_NAME(.init_array.*))
+ .init_array.00000
+                0x2000052c        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__call_atexit.o)
+ *(.init_array)
+ .init_array    0x20000530        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+ *(SORT_BY_NAME(.fini_array.*))
+ *(.fini_array)
+ .fini_array    0x20000534        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+                0x20000538                __init_array_end = .
+
+.bss            0x20000538       0x54 load address 0x00003c78
+                0x20000538                . = ALIGN (0x4)
+                0x20000538                __BSS_START = .
+                0x20000538                __bss_start__ = .
+ *(.bss)
+ .bss           0x20000538       0x1c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+ *(.bss*)
+ .bss.g_lptmrIsrCnt
+                0x20000554        0x4 app\main.o
+                0x20000554                g_lptmrIsrCnt
+ .bss.g_clockManCallbacksArr
+                0x20000558        0x4 board\clock_config.o
+                0x20000558                g_clockManCallbacksArr
+ .bss.g_clockState
+                0x2000055c       0x10 drivers\clock_YTM32B1Lx.o
+ .bss.g_fxoscClkFreq
+                0x2000056c        0x4 drivers\clock_YTM32B1Lx.o
+ .bss.g_sxoscClkFreq
+                0x20000570        0x4 drivers\clock_YTM32B1Lx.o
+ .bss.s_virtEdmaState
+                0x20000574        0x4 drivers\dma_driver.o
+ .bss.g_interruptDisableCount
+                0x20000578        0x4 drivers\interrupt_manager.o
+ .bss.s_lptmrClkFreq
+                0x2000057c        0x4 drivers\lptmr_driver.o
+ .bss.s_osif_tick_cnt
+                0x20000580        0x4 drivers\osif_baremetal.o
+ .bss.LED_Step_Cnt
+                0x20000584        0x2 src\WS2812B.o
+                0x20000584                LED_Step_Cnt
+ .bss.LED_Step_Timer_Cnt
+                0x20000586        0x2 src\WS2812B.o
+                0x20000586                LED_Step_Timer_Cnt
+ .bss.__lock___atexit_recursive_mutex
+                0x20000588        0x1 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+                0x20000588                __lock___atexit_recursive_mutex
+ *(COMMON)
+                0x2000058c                . = ALIGN (0x4)
+ *fill*         0x20000589        0x3 
+                0x2000058c                __bss_end__ = .
+                0x2000058c                __BSS_END = .
+
+.heap           0x2000058c        0x4 load address 0x00003ccc
+                0x20000590                . = ALIGN (0x8)
+ *fill*         0x2000058c        0x4 
+                0x20000590                __end__ = .
+                0x20000590                __heap_start__ = .
+                [!provide]                PROVIDE (end = .)
+                [!provide]                PROVIDE (_end = .)
+                [!provide]                PROVIDE (__end = .)
+                0x20000590                __HeapBase = .
+                0x20000590                . = (. + HEAP_SIZE)
+                0x20000590                __HeapLimit = .
+                0x20000590                __heap_limit = .
+                0x20000590                __heap_end__ = .
+                0x20004000                __StackTop = (ORIGIN (m_data) + LENGTH (m_data))
+                0x20003800                __StackLimit = (__StackTop - STACK_SIZE)
+                0x20004000                PROVIDE (__stack = __StackTop)
+                0x20004000                __RAM_END = __StackTop
+
+.stack          0x20003800      0x800 load address 0x00006f40
+                0x20003800                . = ALIGN (0x8)
+                0x20003800                __stack_start__ = .
+                0x20004000                . = (. + STACK_SIZE)
+ *fill*         0x20003800      0x800 
+                0x20004000                __stack_end__ = .
+
+.ARM.attributes
+                0x00000000       0x28
+ *(.ARM.attributes)
+ .ARM.attributes
+                0x00000000       0x1e d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crti.o
+ .ARM.attributes
+                0x0000001e       0x2c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+ .ARM.attributes
+                0x0000004a       0x2c app\main.o
+ .ARM.attributes
+                0x00000076       0x2c board\clock_config.o
+ .ARM.attributes
+                0x000000a2       0x2c board\peripherals_config.o
+ .ARM.attributes
+                0x000000ce       0x2c board\pin_mux.o
+ .ARM.attributes
+                0x000000fa       0x2c drivers\clock_YTM32B1Lx.o
+ .ARM.attributes
+                0x00000126       0x2c drivers\dma_driver.o
+ .ARM.attributes
+                0x00000152       0x2c drivers\dma_hw_access.o
+ .ARM.attributes
+                0x0000017e       0x2c drivers\dma_irq.o
+ .ARM.attributes
+                0x000001aa       0x2c drivers\interrupt_manager.o
+ .ARM.attributes
+                0x000001d6       0x2c drivers\lptmr_driver.o
+ .ARM.attributes
+                0x00000202       0x2c drivers\lptmr_hw_access.o
+ .ARM.attributes
+                0x0000022e       0x2c drivers\osif_baremetal.o
+ .ARM.attributes
+                0x0000025a       0x2c drivers\pins_driver.o
+ .ARM.attributes
+                0x00000286       0x2c drivers\pins_port_hw_access.o
+ .ARM.attributes
+                0x000002b2       0x2c src\LED_Data.o
+ .ARM.attributes
+                0x000002de       0x2c src\WS2812B.o
+ .ARM.attributes
+                0x0000030a       0x1b startup\YTM32B1LE0_startup_gcc.o
+ .ARM.attributes
+                0x00000325       0x2c startup\startup.o
+ .ARM.attributes
+                0x00000351       0x2c startup\system_YTM32B1LE0.o
+ .ARM.attributes
+                0x0000037d       0x1e d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+ .ARM.attributes
+                0x0000039b       0x1e d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
+ .ARM.attributes
+                0x000003b9       0x1e d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_aeabi_uldivmod.o)
+ .ARM.attributes
+                0x000003d7       0x2c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_muldi3.o)
+ .ARM.attributes
+                0x00000403       0x2c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
+ .ARM.attributes
+                0x0000042f       0x1e d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzdi2.o)
+ .ARM.attributes
+                0x0000044d       0x1e d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzsi2.o)
+ .ARM.attributes
+                0x0000046b       0x2c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-impure.o)
+ .ARM.attributes
+                0x00000497       0x2c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__call_atexit.o)
+ .ARM.attributes
+                0x000004c3       0x2c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-atexit.o)
+ .ARM.attributes
+                0x000004ef       0x2c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-fini.o)
+ .ARM.attributes
+                0x0000051b       0x2c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .ARM.attributes
+                0x00000547       0x2c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__atexit.o)
+                0x00000001                ASSERT ((__rom_end <= (ORIGIN (m_text) + LENGTH (m_text))), Region m_text overflowed!)
+                0x00000001                ASSERT ((__StackLimit >= __HeapLimit), region m_data overflowed with stack and heap)
+OUTPUT(lptmr.elf elf32-littlearm)
+LOAD linker stubs
+
+.debug_info     0x00000000     0xbe3f
+ .debug_info    0x00000000     0x104e app\main.o
+ .debug_info    0x0000104e      0xa6a board\clock_config.o
+ .debug_info    0x00001ab8      0x765 board\peripherals_config.o
+ .debug_info    0x0000221d      0x540 board\pin_mux.o
+ .debug_info    0x0000275d     0x19b2 drivers\clock_YTM32B1Lx.o
+ .debug_info    0x0000410f     0x2537 drivers\dma_driver.o
+ .debug_info    0x00006646      0x8ad drivers\dma_hw_access.o
+ .debug_info    0x00006ef3      0x3e0 drivers\dma_irq.o
+ .debug_info    0x000072d3      0x76f drivers\interrupt_manager.o
+ .debug_info    0x00007a42     0x15a3 drivers\lptmr_driver.o
+ .debug_info    0x00008fe5      0x151 drivers\lptmr_hw_access.o
+ .debug_info    0x00009136      0x7cb drivers\osif_baremetal.o
+ .debug_info    0x00009901     0x1048 drivers\pins_driver.o
+ .debug_info    0x0000a949      0x55f drivers\pins_port_hw_access.o
+ .debug_info    0x0000aea8      0x209 src\LED_Data.o
+ .debug_info    0x0000b0b1      0x57f src\WS2812B.o
+ .debug_info    0x0000b630       0x26 startup\YTM32B1LE0_startup_gcc.o
+ .debug_info    0x0000b656      0x371 startup\startup.o
+ .debug_info    0x0000b9c7      0x478 startup\system_YTM32B1LE0.o
+
+.debug_abbrev   0x00000000     0x1f34
+ .debug_abbrev  0x00000000      0x1dd app\main.o
+ .debug_abbrev  0x000001dd      0x142 board\clock_config.o
+ .debug_abbrev  0x0000031f       0xca board\peripherals_config.o
+ .debug_abbrev  0x000003e9      0x12f board\pin_mux.o
+ .debug_abbrev  0x00000518      0x329 drivers\clock_YTM32B1Lx.o
+ .debug_abbrev  0x00000841      0x2b2 drivers\dma_driver.o
+ .debug_abbrev  0x00000af3      0x1ea drivers\dma_hw_access.o
+ .debug_abbrev  0x00000cdd      0x161 drivers\dma_irq.o
+ .debug_abbrev  0x00000e3e      0x223 drivers\interrupt_manager.o
+ .debug_abbrev  0x00001061      0x29f drivers\lptmr_driver.o
+ .debug_abbrev  0x00001300       0xce drivers\lptmr_hw_access.o
+ .debug_abbrev  0x000013ce      0x254 drivers\osif_baremetal.o
+ .debug_abbrev  0x00001622      0x28c drivers\pins_driver.o
+ .debug_abbrev  0x000018ae      0x1bd drivers\pins_port_hw_access.o
+ .debug_abbrev  0x00001a6b       0x93 src\LED_Data.o
+ .debug_abbrev  0x00001afe      0x1cd src\WS2812B.o
+ .debug_abbrev  0x00001ccb       0x14 startup\YTM32B1LE0_startup_gcc.o
+ .debug_abbrev  0x00001cdf      0x119 startup\startup.o
+ .debug_abbrev  0x00001df8      0x13c startup\system_YTM32B1LE0.o
+
+.debug_aranges  0x00000000      0xa50
+ .debug_aranges
+                0x00000000       0x30 app\main.o
+ .debug_aranges
+                0x00000030       0x18 board\clock_config.o
+ .debug_aranges
+                0x00000048       0x18 board\peripherals_config.o
+ .debug_aranges
+                0x00000060       0x18 board\pin_mux.o
+ .debug_aranges
+                0x00000078      0x190 drivers\clock_YTM32B1Lx.o
+ .debug_aranges
+                0x00000208      0x200 drivers\dma_driver.o
+ .debug_aranges
+                0x00000408       0x88 drivers\dma_hw_access.o
+ .debug_aranges
+                0x00000490       0x48 drivers\dma_irq.o
+ .debug_aranges
+                0x000004d8       0xa0 drivers\interrupt_manager.o
+ .debug_aranges
+                0x00000578      0x190 drivers\lptmr_driver.o
+ .debug_aranges
+                0x00000708       0x20 drivers\lptmr_hw_access.o
+ .debug_aranges
+                0x00000728       0x98 drivers\osif_baremetal.o
+ .debug_aranges
+                0x000007c0      0x178 drivers\pins_driver.o
+ .debug_aranges
+                0x00000938       0x38 drivers\pins_port_hw_access.o
+ .debug_aranges
+                0x00000970       0x18 src\LED_Data.o
+ .debug_aranges
+                0x00000988       0x58 src\WS2812B.o
+ .debug_aranges
+                0x000009e0       0x20 startup\YTM32B1LE0_startup_gcc.o
+ .debug_aranges
+                0x00000a00       0x20 startup\startup.o
+ .debug_aranges
+                0x00000a20       0x30 startup\system_YTM32B1LE0.o
+
+.debug_ranges   0x00000000      0x8f0
+ .debug_ranges  0x00000000       0x20 app\main.o
+ .debug_ranges  0x00000020      0x180 drivers\clock_YTM32B1Lx.o
+ .debug_ranges  0x000001a0      0x1f0 drivers\dma_driver.o
+ .debug_ranges  0x00000390       0x78 drivers\dma_hw_access.o
+ .debug_ranges  0x00000408       0x38 drivers\dma_irq.o
+ .debug_ranges  0x00000440       0x90 drivers\interrupt_manager.o
+ .debug_ranges  0x000004d0      0x180 drivers\lptmr_driver.o
+ .debug_ranges  0x00000650       0x10 drivers\lptmr_hw_access.o
+ .debug_ranges  0x00000660       0x88 drivers\osif_baremetal.o
+ .debug_ranges  0x000006e8      0x168 drivers\pins_driver.o
+ .debug_ranges  0x00000850       0x28 drivers\pins_port_hw_access.o
+ .debug_ranges  0x00000878       0x48 src\WS2812B.o
+ .debug_ranges  0x000008c0       0x10 startup\startup.o
+ .debug_ranges  0x000008d0       0x20 startup\system_YTM32B1LE0.o
+
+.debug_line     0x00000000     0x5ad6
+ .debug_line    0x00000000      0x44c app\main.o
+ .debug_line    0x0000044c      0x23f board\clock_config.o
+ .debug_line    0x0000068b      0x22f board\peripherals_config.o
+ .debug_line    0x000008ba      0x1c9 board\pin_mux.o
+ .debug_line    0x00000a83      0xe00 drivers\clock_YTM32B1Lx.o
+ .debug_line    0x00001883     0x102c drivers\dma_driver.o
+ .debug_line    0x000028af      0x588 drivers\dma_hw_access.o
+ .debug_line    0x00002e37      0x21e drivers\dma_irq.o
+ .debug_line    0x00003055      0x535 drivers\interrupt_manager.o
+ .debug_line    0x0000358a      0xa06 drivers\lptmr_driver.o
+ .debug_line    0x00003f90      0x17c drivers\lptmr_hw_access.o
+ .debug_line    0x0000410c      0x461 drivers\osif_baremetal.o
+ .debug_line    0x0000456d      0x746 drivers\pins_driver.o
+ .debug_line    0x00004cb3      0x366 drivers\pins_port_hw_access.o
+ .debug_line    0x00005019      0x145 src\LED_Data.o
+ .debug_line    0x0000515e      0x4bb src\WS2812B.o
+ .debug_line    0x00005619       0xaf startup\YTM32B1LE0_startup_gcc.o
+ .debug_line    0x000056c8      0x1c2 startup\startup.o
+ .debug_line    0x0000588a      0x24c startup\system_YTM32B1LE0.o
+
+.debug_str      0x00000000     0x4eb4
+ .debug_str     0x00000000     0x1aa1 app\main.o
+                               0x1bb9 (size before relaxing)
+ .debug_str     0x00001aa1      0x1a9 board\clock_config.o
+                               0x12e5 (size before relaxing)
+ .debug_str     0x00001c4a      0x308 board\peripherals_config.o
+                                0xfcf (size before relaxing)
+ .debug_str     0x00001f52       0x16 board\pin_mux.o
+                                0x7ef (size before relaxing)
+ .debug_str     0x00001f68      0x7af drivers\clock_YTM32B1Lx.o
+                               0x18e6 (size before relaxing)
+ .debug_str     0x00002717     0x126d drivers\dma_driver.o
+                               0x1f7e (size before relaxing)
+ .debug_str     0x00003984      0x171 drivers\dma_hw_access.o
+                                0x713 (size before relaxing)
+ .debug_str     0x00003af5       0xa1 drivers\dma_irq.o
+                                0x35c (size before relaxing)
+ .debug_str     0x00003b96      0x2a1 drivers\interrupt_manager.o
+                                0x6b5 (size before relaxing)
+ .debug_str     0x00003e37      0x5d7 drivers\lptmr_driver.o
+                               0x14d1 (size before relaxing)
+ .debug_str     0x0000440e       0x47 drivers\lptmr_hw_access.o
+                                0x231 (size before relaxing)
+ .debug_str     0x00004455      0x1e5 drivers\osif_baremetal.o
+                                0xcab (size before relaxing)
+ .debug_str     0x0000463a      0x478 drivers\pins_driver.o
+                               0x1147 (size before relaxing)
+ .debug_str     0x00004ab2       0x67 drivers\pins_port_hw_access.o
+                                0x6ad (size before relaxing)
+ .debug_str     0x00004b19       0x1d src\LED_Data.o
+                                0x3da (size before relaxing)
+ .debug_str     0x00004b36       0xe4 src\WS2812B.o
+                                0x520 (size before relaxing)
+ .debug_str     0x00004c1a       0x5e startup\YTM32B1LE0_startup_gcc.o
+                                 0xce (size before relaxing)
+ .debug_str     0x00004c78      0x16e startup\startup.o
+                                0x3a0 (size before relaxing)
+ .debug_str     0x00004de6       0xce startup\system_YTM32B1LE0.o
+                                0x37e (size before relaxing)
+
+.comment        0x00000000       0x49
+ .comment       0x00000000       0x49 app\main.o
+                                 0x4a (size before relaxing)
+ .comment       0x00000049       0x4a board\clock_config.o
+ .comment       0x00000049       0x4a board\peripherals_config.o
+ .comment       0x00000049       0x4a board\pin_mux.o
+ .comment       0x00000049       0x4a drivers\clock_YTM32B1Lx.o
+ .comment       0x00000049       0x4a drivers\dma_driver.o
+ .comment       0x00000049       0x4a drivers\dma_hw_access.o
+ .comment       0x00000049       0x4a drivers\dma_irq.o
+ .comment       0x00000049       0x4a drivers\interrupt_manager.o
+ .comment       0x00000049       0x4a drivers\lptmr_driver.o
+ .comment       0x00000049       0x4a drivers\lptmr_hw_access.o
+ .comment       0x00000049       0x4a drivers\osif_baremetal.o
+ .comment       0x00000049       0x4a drivers\pins_driver.o
+ .comment       0x00000049       0x4a drivers\pins_port_hw_access.o
+ .comment       0x00000049       0x4a src\LED_Data.o
+ .comment       0x00000049       0x4a src\WS2812B.o
+ .comment       0x00000049       0x4a startup\startup.o
+ .comment       0x00000049       0x4a startup\system_YTM32B1LE0.o
+
+.debug_frame    0x00000000     0x2518
+ .debug_frame   0x00000000       0x6c app\main.o
+ .debug_frame   0x0000006c      0x5f8 drivers\clock_YTM32B1Lx.o
+ .debug_frame   0x00000664      0x7cc drivers\dma_driver.o
+ .debug_frame   0x00000e30      0x1d8 drivers\dma_hw_access.o
+ .debug_frame   0x00001008       0xc0 drivers\dma_irq.o
+ .debug_frame   0x000010c8      0x228 drivers\interrupt_manager.o
+ .debug_frame   0x000012f0      0x618 drivers\lptmr_driver.o
+ .debug_frame   0x00001908       0x30 drivers\lptmr_hw_access.o
+ .debug_frame   0x00001938      0x1f8 drivers\osif_baremetal.o
+ .debug_frame   0x00001b30      0x590 drivers\pins_driver.o
+ .debug_frame   0x000020c0       0x90 drivers\pins_port_hw_access.o
+ .debug_frame   0x00002150      0x10c src\WS2812B.o
+ .debug_frame   0x0000225c       0x30 startup\startup.o
+ .debug_frame   0x0000228c       0x68 startup\system_YTM32B1LE0.o
+ .debug_frame   0x000022f4       0x20 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+ .debug_frame   0x00002314       0x34 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_muldi3.o)
+ .debug_frame   0x00002348       0x3c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
+ .debug_frame   0x00002384       0x54 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__call_atexit.o)
+ .debug_frame   0x000023d8       0x28 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-atexit.o)
+ .debug_frame   0x00002400       0x2c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-fini.o)
+ .debug_frame   0x0000242c       0xb0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .debug_frame   0x000024dc       0x3c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__atexit.o)
